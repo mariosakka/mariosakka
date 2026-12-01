@@ -74,35 +74,35 @@ OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and t
 <tr>
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/monitor.iot">Monitor.IoT</a></h4>
-<p>End-to-end smart home service: devices, a deployed server and an app to control and monitor them.</p>
 <img src="https://skillicons.dev/icons?i=flutter,arduino,express,redis,mongodb&amp;perline=5" height="32" alt="">
+<p>End-to-end smart home service: devices, a deployed server and an app to control and monitor them.</p>
 </td>
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/DIY-Laptop-Cooling-Pad">DIY Laptop Cooling Pad</a></h4>
-<p>Cooling pad controlled by buttons or wirelessly from a desktop app.</p>
 <img src="https://skillicons.dev/icons?i=rust,py&amp;perline=5" height="32" alt="">
+<p>Cooling pad controlled by buttons or wirelessly from a desktop app.</p>
 </td>
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/RecipeGPT-2.0">RecipeGPT</a></h4>
-<p>AI recipe generator with accounts, sharing and an in-app chatbot, also as an <a href="https://github.com/mariosakka/RecipeGPT">Android app</a>.</p>
 <img src="https://skillicons.dev/icons?i=react,spring,firebase,docker,gcp&amp;perline=5" height="32" alt="">
+<p>AI recipe generator with accounts, sharing and an in-app chatbot, also as an <a href="https://github.com/mariosakka/RecipeGPT">Android app</a>.</p>
 </td>
 </tr>
 <tr>
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/vscode-desk">vscode-desk</a></h4>
-<p>Tabbed bookmark sidebar for VS Code with an embedded MCP server.</p>
 <img src="https://skillicons.dev/icons?i=ts&amp;perline=5" height="32" alt="">
+<p>Tabbed bookmark sidebar for VS Code with an embedded MCP server.</p>
 </td>
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/sprouts">sprouts</a></h4>
-<p>Deterministic botanical SVG art for Vue, React and Angular.</p>
 <img src="https://skillicons.dev/icons?i=ts,vue,react,angular&amp;perline=5" height="32" alt="">
+<p>Deterministic botanical SVG art for Vue, React and Angular.</p>
 </td>
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/uni-semester-hub">uni-semester-hub</a></h4>
-<p>Data-driven semester hub: timetable, calendar, to-dos and course info.</p>
 <img src="https://skillicons.dev/icons?i=vue,vite&amp;perline=5" height="32" alt="">
+<p>Data-driven semester hub: timetable, calendar, to-dos and course info.</p>
 </td>
 </tr>
 </table>
