@@ -22,19 +22,7 @@ You can check out my projects and my solutions to university assignments below.
 
 ## 🛣️ Roadmap
 
-```mermaid
-timeline
-    title The path so far
-    2018 - 2022 : Jerusalem School of Bucharest : Baccalaureate, 97.3%
-    2022 - 2026 : Bachelor's in Information Engineering (UPB, in English) : average 9.45
-    2023 : POLIFEST volunteer at the FILS booth
-    2024 - 2025 : GDG on Campus UNSTPB : App Dev Lead
-    2025 : Colete Online intern : Integration and performance testing
-    2025 : Build with AI hackathon : DashGem
-    2025 - 2026 : Colete Online Junior Engineer : Magento 2 integration
-    2026 : Microsoft : Cloud Solution Architect
-    2026 - 2028 : MSc Artificial Intelligence : UPB
-```
+<img src="docs/assets/roadmap.svg" width="100%" alt="Roadmap: 2018-2022 Jerusalem School of Bucharest; 2022-2026 Bachelor's in Information Engineering at UPB; 2023 FILS-UPB volunteer; 2024-2025 GDG on Campus UNSTPB App Dev Lead; 2025-2026 Colete Online; 2026-2028 MSc in Artificial Intelligence at UPB; 2026-now Microsoft Cloud Solution Architect">
 
 ## 💼 Experience
 
