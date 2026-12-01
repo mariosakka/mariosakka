@@ -301,9 +301,9 @@ Click a logo or a name to open the credential.
 | <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/C8595FAF656581F8"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**Copilot and Agent Administration Fundamentals**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/C8595FAF656581F8) | Nov 2026 |
 | <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/56F3344B2157D226"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**GitHub Foundations**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/56F3344B2157D226) | Nov 2026 |
 | <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/63FF7F19C5F4B2D"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**Azure Fundamentals**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/63FF7F19C5F4B2D) | Jul 2026 |
-| [![Digital Stack](https://img.shields.io/badge/-Digital%20Stack-444?style=flat-square)](https://learn.digitalstack.ro/mod/linkedincert/verify_certificate.php?code=DMSuUDJRSd) | [Build with AI 2025 Bucharest](https://learn.digitalstack.ro/mod/linkedincert/verify_certificate.php?code=DMSuUDJRSd) (hackathon diploma) | Apr 2025 |
+| <img src="docs/assets/digitalstack.png" height="22" alt="Digital Stack"> | Build with AI 2025 Bucharest (hackathon diploma) | Apr 2025 |
 | [![Udemy](https://img.shields.io/badge/-Udemy-A435F0?logo=udemy&logoColor=white&style=flat-square)](https://www.udemy.com/certificate/UC-db082d31-17b5-4755-934a-cd7e8321da06/) | [The Complete Android 14 & Kotlin Development Masterclass](https://www.udemy.com/certificate/UC-db082d31-17b5-4755-934a-cd7e8321da06/) | Jan 2025 |
 | GDG Europe | GDG on Campus Affiliate Letter | |
-| FILS-UPB | Diploma of Volunteering (POLIFEST 2023) | 2023 |
+| FILS-UPB | [Diploma of Volunteering (POLIFEST 2023)](https://drive.google.com/file/d/1n0xrv3aqMqnX6v79ZDowpCcanhBuyuA6/view?usp=sharing) | 2023 |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:50E6FF,100:0078D4&section=footer" width="100%" alt=""/>
