@@ -1,10 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0078D4,100:50E6FF&text=Mohamad-Mario%20Sakka&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Cloud%20Solution%20Architect%20%C2%B7%20AI%20MSc&descAlignY=58&descSize=18" width="100%" alt="banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0078D4,100:50E6FF&text=Mohamad-Mario%20Sakka&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Cloud%20Solution%20Architect%20%C2%B7%20AI%20MSc&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="banner"/>
 
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=0078D4&center=true&vCenter=true&width=560&lines=Cloud+Solution+Architect+%40+Microsoft;AI+MSc+%40+Politehnica+Bucharest;Web+%C2%B7+Apps+%C2%B7+Embedded+%C2%B7+AI)](https://git.io/typing-svg)
 
-<a href="https://mohamad-mario-sakka.com"><img src="public/favicon.svg" height="22" align="absmiddle" alt=""> <b>Portfolio</b></a>
+<a href="https://mohamad-mario-sakka.com"><img src="docs/assets/portfolio.svg" height="22" align="absmiddle" alt=""> <b>Portfolio</b></a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/mario-sakka"><img src="docs/assets/linkedin.svg" height="22" align="absmiddle" alt=""> <b>mario-sakka</b></a>
 
@@ -48,16 +48,16 @@ timeline
 
 | When | Role | Where |
 | --- | --- | --- |
-| Nov 2024 – Aug 2025 | **App Dev Lead**, core team | [GDG on Campus UNSTPB](https://gdg.community.dev/gdg-on-campus-national-university-of-science-and-technology-politehnica-bucharest-bucharest-romania/): organised the App Development Workshop, gave talks at the Git workshop and volunteered at events |
-| 2023 | Volunteer | FILS-UPB, POLIFEST 2023 faculty booth |
+| Nov 2024 – Aug 2025 | **App Dev Lead**, core team | <img src="docs/assets/gdg.svg" height="20" align="absmiddle" alt=""> [GDG on Campus UNSTPB](https://gdg.community.dev/gdg-on-campus-national-university-of-science-and-technology-politehnica-bucharest-bucharest-romania/): organised the App Development Workshop, gave talks at the Git workshop and volunteered at events |
+| 2023 | Volunteer | <img src="docs/assets/fils.png" height="20" align="absmiddle" alt=""> FILS-UPB, POLIFEST 2023 faculty booth |
 
 ## 🎓 Education
 
 | When | Degree | Where |
 | --- | --- | --- |
-| 2026 – 2028 | <img src="docs/assets/msc-ai.svg" height="18" align="absmiddle" alt=""> **MSc, Artificial Intelligence** | University Politehnica of Bucharest |
-| 2022 – 2026 | <img src="docs/assets/info-eng.svg" height="18" align="absmiddle" alt=""> **Bachelor's in Information Engineering** (Computer Science, taught in English), average **9.45** | University Politehnica of Bucharest, Faculty of Engineering in Foreign Languages |
-| 2018 – 2022 | **Baccalaureate**, Scientific Stream, **97.3%** | Jerusalem School of Bucharest |
+| 2026 – 2028 | <img src="docs/assets/msc-ai.svg" height="18" align="absmiddle" alt=""> **MSc, Artificial Intelligence** | <img src="docs/assets/upb.webp" height="24" align="absmiddle" alt=""> University Politehnica of Bucharest |
+| 2022 – 2026 | <img src="docs/assets/info-eng.svg" height="18" align="absmiddle" alt=""> **Bachelor's in Information Engineering** (Computer Science, taught in English), average **9.45** | <img src="docs/assets/upb.webp" height="24" align="absmiddle" alt=""> University Politehnica of Bucharest, Faculty of Engineering in Foreign Languages |
+| 2018 – 2022 | **Baccalaureate**, Scientific Stream, **97.3%** | <img src="docs/assets/jsb.webp" height="24" align="absmiddle" alt=""> Jerusalem School of Bucharest |
 
 <details>
 <summary>Bachelor's in Information Engineering: subjects</summary>
@@ -65,6 +65,8 @@ timeline
 OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and threads, Django, Flask) · Databases · Microprocessor Architecture (Rust) · Mobile App Development (Kotlin) · Internet of Things (Flutter, Firebase, Arduino) · Computer Graphics (OpenGL) · Algorithm Design · Computer Networks · Computer Architecture · Formal Languages & Compilers (Python, YACC)
 
 </details>
+
+<img src="docs/assets/divider.svg" width="100%" height="6" alt="">
 
 ## 🚀 Projects
 
@@ -174,6 +176,8 @@ OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and t
 </table>
 
 </details>
+
+<img src="docs/assets/divider.svg" width="100%" height="6" alt="">
 
 ## 📚 Coursework
 
@@ -327,6 +331,8 @@ Lab and assignment solutions from my studies, by year and semester.
 </blockquote>
 
 </details>
+
+<img src="docs/assets/divider.svg" width="100%" height="6" alt="">
 
 ## 🧰 Skills
 
