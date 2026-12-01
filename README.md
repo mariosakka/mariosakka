@@ -6,7 +6,7 @@
 
 <a href="https://mohamad-mario-sakka.com"><img src="public/favicon.svg" height="22" align="absmiddle" alt=""> <b>Portfolio</b></a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/mario-sakka"><img src="docs/assets/linkedin.svg" height="22" align="absmiddle" alt=""> <b>LinkedIn</b></a>
+<a href="https://www.linkedin.com/in/mario-sakka"><img src="docs/assets/linkedin.svg" height="22" align="absmiddle" alt=""> <b>mario-sakka</b></a>
 
 </div>
 
