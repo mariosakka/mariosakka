@@ -22,7 +22,7 @@ You can check out my projects and my solutions to university assignments below.
 
 ## 🛣️ Roadmap
 
-<img src="docs/assets/roadmap.svg" width="100%" alt="Roadmap: 2018-2022 Jerusalem School of Bucharest; 2022-2026 Bachelor's in Information Engineering at UPB; 2023 FILS-UPB volunteer; 2024-2025 GDG on Campus UNSTPB App Dev Lead; 2025-2026 Colete Online; 2026-2028 MSc in Artificial Intelligence at UPB; 2026-now Microsoft Cloud Solution Architect">
+<img src="docs/assets/roadmap.svg" width="100%" alt="Roadmap: Sep 2018 – Jul 2022 Jerusalem School of Bucharest (Baccalaureate); Oct 2022 – Jul 2026 Bachelor&#39;s in Information Engineering at UPB; 2023 FILS-UPB volunteer; Nov 2024 – Aug 2025 GDG on Campus UNSTPB App Dev Lead; Jul 2025 – Sep 2026 Colete Online; Sep 2026 – Jul 2028 MSc in Artificial Intelligence at UPB; Oct 2026 – now Microsoft Cloud Solution Architect">
 
 ## 💼 Experience
 
@@ -265,7 +265,7 @@ Lab and assignment solutions from my studies, by year and semester.
 
 ## 🧰 Skills
 
-<img src="docs/assets/skills.svg" width="100%" alt="Java, C++, Python, TypeScript, HTML, CSS, React, AngularJS, Spring Boot, Express, Google Cloud, Azure, Microsoft 365 Copilot, Magento, OpenCart, GitHub, Rust, Kotlin, Flutter, Firebase, Docker, MongoDB, MySQL, Prisma, Redis, Elasticsearch, Grafana k6, PHP, Linux, UML, Design Patterns">
+<img src="docs/assets/skills.svg" width="100%" alt="Skills. Languages: Java, C, C++, Python, TypeScript, JavaScript, Kotlin, Rust, PHP. Web and backend: HTML, CSS, React, AngularJS, Vue, Vite, Tailwind CSS, Node.js, Express, Spring Boot, Thymeleaf, Magento, OpenCart. Cloud and DevOps: Azure, Google Cloud, Microsoft 365 Copilot, Docker, GitHub, GitHub Actions, Heroku, Firebase, Linux, Grafana k6. Data and databases: MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch, Prisma, Hadoop, Jupyter, pandas, NumPy. Semantic Web: RDF, OWL, SPARQL, XML, XSLT, Protégé, Apache Jena, GraphDB. AI and automation: OpenAI API, Gemini, UiPath. Mobile, embedded and graphics: Flutter, Android, Arduino, Raspberry Pi, OpenGL. Engineering practices: UML, Design Patterns, Gradle, Maven, JUnit">
 
 ## 📜 Certifications
 
