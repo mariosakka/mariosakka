@@ -55,8 +55,8 @@ timeline
 
 | When | Degree | Where |
 | --- | --- | --- |
-| 2026 – 2028 | **MSc, Artificial Intelligence** | University Politehnica of Bucharest |
-| 2022 – 2026 | **Bachelor's in Information Engineering** (Computer Science, taught in English), average **9.45** | University Politehnica of Bucharest, Faculty of Engineering in Foreign Languages |
+| 2026 – 2028 | <img src="docs/assets/msc-ai.svg" height="18" align="absmiddle" alt=""> **MSc, Artificial Intelligence** | University Politehnica of Bucharest |
+| 2022 – 2026 | <img src="docs/assets/info-eng.svg" height="18" align="absmiddle" alt=""> **Bachelor's in Information Engineering** (Computer Science, taught in English), average **9.45** | University Politehnica of Bucharest, Faculty of Engineering in Foreign Languages |
 | 2018 – 2022 | **Baccalaureate**, Scientific Stream, **97.3%** | Jerusalem School of Bucharest |
 
 <details>
@@ -70,14 +70,42 @@ OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and t
 
 ### Featured
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Monitor.IoT**](https://github.com/mariosakka/monitor.iot) | End-to-end smart home service: devices, a deployed server and an app to control and monitor them | Flutter · Arduino · Express · Redis · MongoDB |
-| [**DIY Laptop Cooling Pad**](https://github.com/mariosakka/DIY-Laptop-Cooling-Pad) | Cooling pad controlled by buttons or wirelessly from a desktop app | Rust (embassy-rs) · Python · RP Pico W |
-| [**RecipeGPT**](https://github.com/mariosakka/RecipeGPT-2.0) ([live](https://recipegpt-7d00c.web.app)) | AI recipe generator with accounts, sharing and a live chatbot, also as an [Android app](https://github.com/mariosakka/RecipeGPT) | React · Spring Boot · Firebase · Docker · GCP |
-| [**vscode-desk**](https://github.com/mariosakka/vscode-desk) | Tabbed bookmark sidebar for VS Code with an embedded MCP server | TypeScript |
-| [**sprouts**](https://github.com/mariosakka/sprouts) | Deterministic botanical SVG art for Vue, React and Angular | TypeScript |
-| [**uni-semester-hub**](https://github.com/mariosakka/uni-semester-hub) | Data-driven semester hub: timetable, calendar, to-dos and course info | Vue 3 · Vite |
+<table>
+<tr>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/monitor.iot">Monitor.IoT</a></h4>
+<p>End-to-end smart home service: devices, a deployed server and an app to control and monitor them.</p>
+<img src="https://skillicons.dev/icons?i=flutter,arduino,express,redis,mongodb&amp;perline=5" height="32" alt="">
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/DIY-Laptop-Cooling-Pad">DIY Laptop Cooling Pad</a></h4>
+<p>Cooling pad controlled by buttons or wirelessly from a desktop app.</p>
+<img src="https://skillicons.dev/icons?i=rust,py&amp;perline=5" height="32" alt="">
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/RecipeGPT-2.0">RecipeGPT</a></h4>
+<p>AI recipe generator with accounts, sharing and an in-app chatbot, also as an <a href="https://github.com/mariosakka/RecipeGPT">Android app</a>.</p>
+<img src="https://skillicons.dev/icons?i=react,spring,firebase,docker,gcp&amp;perline=5" height="32" alt="">
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/vscode-desk">vscode-desk</a></h4>
+<p>Tabbed bookmark sidebar for VS Code with an embedded MCP server.</p>
+<img src="https://skillicons.dev/icons?i=ts&amp;perline=5" height="32" alt="">
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/sprouts">sprouts</a></h4>
+<p>Deterministic botanical SVG art for Vue, React and Angular.</p>
+<img src="https://skillicons.dev/icons?i=ts,vue,react,angular&amp;perline=5" height="32" alt="">
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/uni-semester-hub">uni-semester-hub</a></h4>
+<p>Data-driven semester hub: timetable, calendar, to-dos and course info.</p>
+<img src="https://skillicons.dev/icons?i=vue,vite&amp;perline=5" height="32" alt="">
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>More projects</b></summary>
@@ -86,7 +114,7 @@ OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and t
 | --- | --- | --- |
 | [**my-agent-skills**](https://github.com/mariosakka/my-agent-skills) | Reusable skills for Claude Code, Codex, Gemini CLI and others | Python |
 | [**DashGem**](https://github.com/andrauritu/DashGem---BuildWithAi) | Reads car dashboard warning lights from a photo, built at the Build with AI 2025 hackathon | Flutter · Gemini · Express |
-| [**E-Hotel**](https://github.com/mariosakka/E-Hotel) ([live](https://e-hotel-sdm.web.app/)) | Booking platform for a hotel chain | React · Express · Firebase · GCP |
+| [**E-Hotel**](https://github.com/mariosakka/E-Hotel) | Booking platform for a hotel chain | React · Express · Firebase · GCP |
 | [**Red Evil: The Laylasaurus Quest**](https://github.com/mariosakka/Red-Evil-The-Laylasaurus-Quest-2D) | 2D game demo, I did the game mechanics | OpenGL (C++) |
 | [**Acuranics**](https://github.com/Abd210/cancer_project) | Backend developer on a team project | Flutter · Express · Firebase |
 | [**8 Queens**](https://github.com/mariosakka/8-Queens-Problem-Genetic-Algorithms) | Genetic algorithm solutions to the 8 queens problem | Python |
@@ -102,7 +130,7 @@ This site's source lives in this repo, and the result is at [mohamad-mario-sakka
 Lab and assignment solutions from my studies, by year and semester.
 
 <details>
-<summary><b>MSc Artificial Intelligence, Year I</b></summary>
+<summary><img src="docs/assets/msc-ai.svg" height="18" align="absmiddle" alt=""> <b>MSc Artificial Intelligence, Year I</b></summary>
 
 <blockquote>
 
@@ -121,7 +149,7 @@ Lab and assignment solutions from my studies, by year and semester.
 </details>
 
 <details>
-<summary><b>Information Engineering Bachelor's, Year IV</b></summary>
+<summary><img src="docs/assets/info-eng.svg" height="18" align="absmiddle" alt=""> <b>Information Engineering Bachelor's, Year IV</b></summary>
 
 <blockquote>
 
@@ -159,7 +187,7 @@ Lab and assignment solutions from my studies, by year and semester.
 </details>
 
 <details>
-<summary><b>Information Engineering Bachelor's, Year III</b></summary>
+<summary><img src="docs/assets/info-eng.svg" height="18" align="absmiddle" alt=""> <b>Information Engineering Bachelor's, Year III</b></summary>
 
 <blockquote>
 
@@ -198,7 +226,7 @@ Lab and assignment solutions from my studies, by year and semester.
 </details>
 
 <details>
-<summary><b>Information Engineering Bachelor's, Year II</b></summary>
+<summary><img src="docs/assets/info-eng.svg" height="18" align="absmiddle" alt=""> <b>Information Engineering Bachelor's, Year II</b></summary>
 
 <blockquote>
 
@@ -223,7 +251,7 @@ Lab and assignment solutions from my studies, by year and semester.
 </details>
 
 <details>
-<summary><b>Information Engineering Bachelor's, Year I</b></summary>
+<summary><img src="docs/assets/info-eng.svg" height="18" align="absmiddle" alt=""> <b>Information Engineering Bachelor's, Year I</b></summary>
 
 <blockquote>
 
