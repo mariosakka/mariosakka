@@ -99,10 +99,13 @@ This site's source lives in this repo, and the result is at [mohamad-mario-sakka
 
 ## 📚 Coursework
 
-Lab and assignment solutions from my studies, by year.
+Lab and assignment solutions from my studies, by year and semester.
 
 <details>
-<summary><b>MSc Artificial Intelligence, Year I, Sem I</b></summary>
+<summary><b>MSc Artificial Intelligence, Year I</b></summary>
+
+<details>
+<summary>Sem I</summary>
 
 - [Data Engineering](https://github.com/mariosakka/data-engineering-labs)
 - [Applied Machine Learning](https://github.com/mariosakka/applied-machine-learning-labs)
@@ -111,8 +114,13 @@ Lab and assignment solutions from my studies, by year.
 
 </details>
 
+</details>
+
 <details>
-<summary><b>Information Engineering Bachelor's, Year IV, Sem II</b></summary>
+<summary><b>Information Engineering Bachelor's, Year IV</b></summary>
+
+<details>
+<summary>Sem II</summary>
 
 - [Semantic Web](https://github.com/mariosakka/semantic-web-labs)
 - [Semantic Web, homework 1](https://github.com/mariosakka/semantic-web-hw-1)
@@ -126,7 +134,7 @@ Lab and assignment solutions from my studies, by year.
 </details>
 
 <details>
-<summary><b>Information Engineering Bachelor's, Year IV, Sem I</b></summary>
+<summary>Sem I</summary>
 
 - [Artificial Intelligence](https://github.com/mariosakka/ai-labs)
 - [Bioinformatics](https://github.com/mariosakka/Bioinformatics)
@@ -140,56 +148,85 @@ Lab and assignment solutions from my studies, by year.
 
 </details>
 
+</details>
+
 <details>
-<summary><b>Information Engineering Bachelor's, Year III, Sem II</b></summary>
+<summary><b>Information Engineering Bachelor's, Year III</b></summary>
+
+<details>
+<summary>Sem II</summary>
 
 - [Software Development Methods](https://github.com/mariosakka/SDM-Labs)
+- [Software Development Methods project (E-Hotel)](https://github.com/mariosakka/E-Hotel)
 - [Web Programming 2](https://github.com/mariosakka/WP2-Labs)
+- [Web Programming project (RecipeGPT 2.0)](https://github.com/mariosakka/RecipeGPT-2.0)
 - [Functional Programming](https://github.com/mariosakka/fp-source-code)
 - [Neural Networks & Genetic Algorithms](https://github.com/mariosakka/NNGA-Labs)
-- [Human Computer Interaction (AnonDocs)](https://github.com/mariosakka/AnonDocs-HCI-Project)
-- [Web Programming project (RecipeGPT 2.0)](https://github.com/mariosakka/RecipeGPT-2.0)
-- [Software Development Methods project (E-Hotel)](https://github.com/mariosakka/E-Hotel)
 - [Neural Networks & Genetic Algorithms project (8 Queens)](https://github.com/mariosakka/8-Queens-Problem-Genetic-Algorithms)
+- [Human Computer Interaction (AnonDocs)](https://github.com/mariosakka/AnonDocs-HCI-Project)
 
 </details>
 
 <details>
-<summary><b>Information Engineering Bachelor's, Year III, Sem I</b></summary>
+<summary>Sem I</summary>
 
 - [Advanced Computer Graphics](https://github.com/mariosakka/ACG-Labs)
 - [ACG 3D game](https://github.com/mariosakka/ACG-3D-Game)
+- [Advanced Computer Graphics demo (Red Evil)](https://github.com/mariosakka/Red-Evil-The-Laylasaurus-Quest-2D)
 - [Mobile Development](https://github.com/mariosakka/dmd-labs)
+- [Development for Mobile Devices project (RecipeGPT Android)](https://github.com/mariosakka/RecipeGPT)
 - [Formal Languages & Compilers](https://github.com/mariosakka/FLC-Lab-Work)
 - [Computer Networks project](https://github.com/mariosakka/depression-symptoms-detection)
 - [Internet of Things project](https://github.com/mariosakka/monitor.iot)
 - [IoT server (Monitor.IoT)](https://github.com/mariosakka/monitor-iot-server)
 - [IoT client (Monitor.IoT)](https://github.com/mariosakka/monitor_iot_client)
-- [Development for Mobile Devices project (RecipeGPT Android)](https://github.com/mariosakka/RecipeGPT)
-- [Advanced Computer Graphics demo (Red Evil)](https://github.com/mariosakka/Red-Evil-The-Laylasaurus-Quest-2D)
+
+</details>
 
 </details>
 
 <details>
 <summary><b>Information Engineering Bachelor's, Year II</b></summary>
 
-- [Sem I: Object-Oriented Programming](https://github.com/mariosakka/OOP-HW-Labs)
-- [Sem I: Databases (EcoLogixHub)](https://github.com/mariosakka/EcoLogixHub-DB-Project)
-- [Sem II: Operating Systems 2](https://github.com/mariosakka/OS2-Labs)
-- [Sem II: Microprocessor Architecture project (DIY Laptop Cooling Pad)](https://github.com/mariosakka/DIY-Laptop-Cooling-Pad)
+<details>
+<summary>Sem II</summary>
+
+- [Operating Systems 2](https://github.com/mariosakka/OS2-Labs)
+- [Microprocessor Architecture project (DIY Laptop Cooling Pad)](https://github.com/mariosakka/DIY-Laptop-Cooling-Pad)
+
+</details>
+
+<details>
+<summary>Sem I</summary>
+
+- [Object-Oriented Programming](https://github.com/mariosakka/OOP-HW-Labs)
+- [Databases (EcoLogixHub)](https://github.com/mariosakka/EcoLogixHub-DB-Project)
+
+</details>
 
 </details>
 
 <details>
 <summary><b>Information Engineering Bachelor's, Year I</b></summary>
 
-- [Sem I: Programming Languages 1](https://github.com/mariosakka/PL-Labs-HW)
-- [Sem I: Operating Systems 1, DiverseProducts](https://github.com/mariosakka/DiverseProducts-OS1-Project-No.1)
-- [Sem I: Operating Systems 1, UpbNotes](https://github.com/mariosakka/UpbNotes-OS1-Project-No.2)
-- [Sem II: Data Structures & Algorithms](https://github.com/mariosakka/DSA-Labs)
-- [Sem II: DSA big assignment 1](https://github.com/mariosakka/DSA-Big-HW1)
-- [Sem II: DSA big assignment 2](https://github.com/mariosakka/DSA-Big-HW2)
-- [Sem II: Intro to Web Programming (WhatsDown)](https://github.com/mariosakka/WhatsDown-IWP-Project)
+<details>
+<summary>Sem II</summary>
+
+- [Data Structures & Algorithms](https://github.com/mariosakka/DSA-Labs)
+- [DSA big assignment 1](https://github.com/mariosakka/DSA-Big-HW1)
+- [DSA big assignment 2](https://github.com/mariosakka/DSA-Big-HW2)
+- [Intro to Web Programming (WhatsDown)](https://github.com/mariosakka/WhatsDown-IWP-Project)
+
+</details>
+
+<details>
+<summary>Sem I</summary>
+
+- [Programming Languages 1](https://github.com/mariosakka/PL-Labs-HW)
+- [Operating Systems 1, DiverseProducts](https://github.com/mariosakka/DiverseProducts-OS1-Project-No.1)
+- [Operating Systems 1, UpbNotes](https://github.com/mariosakka/UpbNotes-OS1-Project-No.2)
+
+</details>
 
 </details>
 
