@@ -74,50 +74,34 @@ OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and t
 <tr>
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/RecipeGPT-2.0">RecipeGPT</a></h4>
-<p>AI recipe generator: sign in, save and share recipes, and ask a chatbot for help while you cook. Also built as an <a href="https://github.com/mariosakka/RecipeGPT">Android app</a>.</p>
+<p>AI recipe generator with saved recipes, sharing and a cooking chatbot.</p>
+<img src="https://skillicons.dev/icons?i=react,spring,firebase,docker,gcp&amp;perline=5" height="32" alt="">
 </td>
 <td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/Red-Evil-The-Laylasaurus-Quest-2D">Red Evil: The Laylasaurus Quest</a></h4>
-<p>2D OpenGL game demo about a student and his friend Layla, who turns into a dinosaur. I built the game mechanics.</p>
+<h4><a href="https://github.com/mariosakka/Red-Evil-The-Laylasaurus-Quest-2D">Red Evil: Laylasaurus Quest</a></h4>
+<p>2D OpenGL game demo where a student's friend turns into a dinosaur.</p>
+<img src="https://skillicons.dev/icons?i=cpp&amp;perline=5" height="32" alt=""><img src="docs/assets/opengl.svg" height="32" alt="OpenGL">
 </td>
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/semantic-web-hw-2">Semantic Book Recommender</a></h4>
-<p>Book recommendations over an RDF/OWL knowledge graph, with graph visualization and a RAG chatbot on Elasticsearch embeddings. Team project: I built the Spring Boot setup, vector search, RAG indexing, graph page and chatbot.</p>
-</td>
-</tr>
-<tr>
-<td valign="bottom" width="33%">
-<img src="https://skillicons.dev/icons?i=react,spring,firebase,docker,gcp&amp;perline=5" height="32" alt="">
-</td>
-<td valign="bottom" width="33%">
-<img src="https://skillicons.dev/icons?i=cpp&amp;perline=5" height="32" alt=""><img src="docs/assets/opengl.svg" height="32" alt="OpenGL">
-</td>
-<td valign="bottom" width="33%">
+<p>Book recommender on an RDF/OWL graph, with a RAG chatbot over Elasticsearch.</p>
 <img src="https://skillicons.dev/icons?i=java,spring,elasticsearch,gradle,docker&amp;perline=5" height="32" alt="">
 </td>
 </tr>
 <tr>
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/Order-Email-Processing-Automation-RPA">Order Email Automation Bot</a></h4>
-<p>UiPath robot that reads order emails in Outlook, parses the order lines, updates a restock spreadsheet, confirms to the customer and logs every outcome.</p>
+<p>UiPath robot that turns order emails into restock spreadsheet updates.</p>
+<img src="docs/assets/uipath.svg" height="32" alt="UiPath">
 </td>
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/DIY-Laptop-Cooling-Pad">Wireless Laptop Cooling Pad</a></h4>
-<p>DIY cooling pad on a Raspberry Pi Pico W, programmed in Rust, controlled with buttons or wirelessly from a Python desktop app.</p>
+<p>Rust-powered cooling pad on a Pico W, run by buttons or a desktop app.</p>
+<img src="https://skillicons.dev/icons?i=rust,py&amp;perline=5" height="32" alt="">
 </td>
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/vscode-desk">VS Code Desk</a></h4>
 <p>Tabbed bookmark sidebar for VS Code with an embedded MCP server.</p>
-</td>
-</tr>
-<tr>
-<td valign="bottom" width="33%">
-<img src="docs/assets/uipath.svg" height="32" alt="UiPath">
-</td>
-<td valign="bottom" width="33%">
-<img src="https://skillicons.dev/icons?i=rust,py&amp;perline=5" height="32" alt="">
-</td>
-<td valign="bottom" width="33%">
 <img src="https://skillicons.dev/icons?i=ts&amp;perline=5" height="32" alt="">
 </td>
 </tr>
