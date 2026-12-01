@@ -40,16 +40,40 @@ You can check out my projects and my solutions to university assignments below.
 
 ## 🎓 Education
 
-| When | Degree | Where |
-| --- | --- | --- |
-| 2026 – 2028 | <img src="docs/assets/msc-ai.svg" height="18" align="absmiddle" alt=""> **MSc, Artificial Intelligence** | <img src="docs/assets/upb.webp" height="24" align="absmiddle" alt=""> University Politehnica of Bucharest |
-| 2022 – 2026 | <img src="docs/assets/info-eng.svg" height="18" align="absmiddle" alt=""> **Bachelor's in Information Engineering** (Computer Science, taught in English), average **9.45** | <img src="docs/assets/upb.webp" height="24" align="absmiddle" alt=""> University Politehnica of Bucharest, Faculty of Engineering in Foreign Languages |
-| 2018 – 2022 | **Baccalaureate**, Scientific Stream, **97.3%** | <img src="docs/assets/jsb.webp" height="24" align="absmiddle" alt=""> Jerusalem School of Bucharest |
+<details>
+<summary><img src="docs/assets/cards/edu-msc.svg" width="96%" alt="MSc in Artificial Intelligence, University Politehnica of Bucharest, Sep 2026 – Jul 2028. Open for subjects."></summary>
+
+- Data Engineering & Data Management for Engineering
+- Applied Machine Learning in Engineering
+- Human-Centric AI for Energy Management
+- Foundations of AI Modeling and Reasoning
+
+</details>
 
 <details>
-<summary>Bachelor's in Information Engineering: subjects</summary>
+<summary><img src="docs/assets/cards/edu-bachelor.svg" width="96%" alt="Bachelor's in Information Engineering, University Politehnica of Bucharest, Oct 2022 – Jul 2026. Open for subjects."></summary>
 
-OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and threads, Django, Flask) · Databases · Microprocessor Architecture (Rust) · Mobile App Development (Kotlin) · Internet of Things (Flutter, Firebase, Arduino) · Computer Graphics (OpenGL) · Algorithm Design · Computer Networks · Computer Architecture · Formal Languages & Compilers (Python, YACC)
+<img src="https://skillicons.dev/icons?i=c,cpp,py,django,flask,bash,rust,kotlin,flutter,firebase,arduino,mysql&amp;perline=12" height="32" alt="">
+
+- Object-Oriented Programming, Data Structures & Algorithms, Algorithm Design
+- Web Programming
+- Operating Systems (Bash, C with processes and threads, Django, Flask)
+- Databases
+- Microprocessor Architecture (Rust)
+- Mobile App Development (Kotlin)
+- Internet of Things (Flutter, Firebase, Arduino)
+- Computer Graphics (OpenGL)
+- Computer Networks and Computer Architecture
+- Formal Languages & Compilers (Python, YACC)
+
+</details>
+
+<details>
+<summary><img src="docs/assets/cards/edu-highschool.svg" width="96%" alt="Baccalaureate, Scientific Stream, Jerusalem School of Bucharest, Sep 2018 – Jul 2022. Open for subjects."></summary>
+
+- Physics
+- Maths
+- Information Technology (SQL)
 
 </details>
 
@@ -241,7 +265,7 @@ Lab and assignment solutions from my studies, by year and semester.
 
 ## 🧰 Skills
 
-<img src="docs/assets/skills.svg" width="100%" alt="Java, C++, Python, TypeScript, HTML, CSS, React, AngularJS, Spring Boot, Express, Google Cloud, Azure, Microsoft 365 Copilot, Magento, OpenCart, GitHub, Rust, Kotlin, Flutter, Firebase, Docker, MongoDB, MySQL, Prisma, Redis, Grafana k6, PHP, Linux">
+<img src="docs/assets/skills.svg" width="100%" alt="Java, C++, Python, TypeScript, HTML, CSS, React, AngularJS, Spring Boot, Express, Google Cloud, Azure, Microsoft 365 Copilot, Magento, OpenCart, GitHub, Rust, Kotlin, Flutter, Firebase, Docker, MongoDB, MySQL, Prisma, Redis, Elasticsearch, Grafana k6, PHP, Linux, UML, Design Patterns">
 
 ## 📜 Certifications
 
