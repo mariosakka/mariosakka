@@ -104,6 +104,8 @@ Lab and assignment solutions from my studies, by year and semester.
 <details>
 <summary><b>MSc Artificial Intelligence, Year I</b></summary>
 
+<blockquote>
+
 <details>
 <summary>Sem I</summary>
 
@@ -114,10 +116,14 @@ Lab and assignment solutions from my studies, by year and semester.
 
 </details>
 
+</blockquote>
+
 </details>
 
 <details>
 <summary><b>Information Engineering Bachelor's, Year IV</b></summary>
+
+<blockquote>
 
 <details>
 <summary>Sem II</summary>
@@ -148,10 +154,14 @@ Lab and assignment solutions from my studies, by year and semester.
 
 </details>
 
+</blockquote>
+
 </details>
 
 <details>
 <summary><b>Information Engineering Bachelor's, Year III</b></summary>
+
+<blockquote>
 
 <details>
 <summary>Sem II</summary>
@@ -183,10 +193,14 @@ Lab and assignment solutions from my studies, by year and semester.
 
 </details>
 
+</blockquote>
+
 </details>
 
 <details>
 <summary><b>Information Engineering Bachelor's, Year II</b></summary>
+
+<blockquote>
 
 <details>
 <summary>Sem II</summary>
@@ -204,10 +218,14 @@ Lab and assignment solutions from my studies, by year and semester.
 
 </details>
 
+</blockquote>
+
 </details>
 
 <details>
 <summary><b>Information Engineering Bachelor's, Year I</b></summary>
+
+<blockquote>
 
 <details>
 <summary>Sem II</summary>
@@ -227,6 +245,8 @@ Lab and assignment solutions from my studies, by year and semester.
 - [Operating Systems 1, UpbNotes](https://github.com/mariosakka/UpbNotes-OS1-Project-No.2)
 
 </details>
+
+</blockquote>
 
 </details>
 
