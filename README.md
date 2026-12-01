@@ -4,8 +4,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=0078D4&center=true&vCenter=true&width=560&lines=Cloud+Solution+Architect+%40+Microsoft;AI+MSc+%40+Politehnica+Bucharest;Web+%C2%B7+Apps+%C2%B7+Embedded+%C2%B7+AI)](https://git.io/typing-svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mohamad--mario--sakka.com-0078D4?style=flat-square&logo=vuedotjs&logoColor=white)](https://mohamad-mario-sakka.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mario--sakka-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mario-sakka)
+<a href="https://mohamad-mario-sakka.com"><img src="public/favicon.svg" height="22" align="absmiddle" alt=""> <b>Portfolio</b></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mario-sakka"><img src="docs/assets/linkedin.svg" height="22" align="absmiddle" alt=""> <b>LinkedIn</b></a>
 
 </div>
 
@@ -25,7 +26,7 @@ You can check out my projects and my solutions to university assignments below.
 timeline
     title The path so far
     2018 - 2022 : Jerusalem School of Bucharest : Baccalaureate, 97.3%
-    2022 - 2026 : BEng Computer Science (UPB, in English) : average 9.45
+    2022 - 2026 : Bachelor's in Information Engineering (UPB, in English) : average 9.45
     2023 : POLIFEST volunteer at the FILS booth
     2024 - 2025 : GDG on Campus UNSTPB : App Dev Lead
     2025 : Colete Online intern : Integration and performance testing
@@ -55,11 +56,11 @@ timeline
 | When | Degree | Where |
 | --- | --- | --- |
 | 2026 – 2028 | **MSc, Artificial Intelligence** | University Politehnica of Bucharest |
-| 2022 – 2026 | **BEng, Computer Science** (Information Engineering in English), average **9.45** | University Politehnica of Bucharest, Faculty of Engineering in Foreign Languages |
+| 2022 – 2026 | **Bachelor's in Information Engineering** (Computer Science, taught in English), average **9.45** | University Politehnica of Bucharest, Faculty of Engineering in Foreign Languages |
 | 2018 – 2022 | **Baccalaureate**, Scientific Stream, **97.3%** | Jerusalem School of Bucharest |
 
 <details>
-<summary>Bachelor's coursework</summary>
+<summary>Bachelor's in Information Engineering: subjects</summary>
 
 OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and threads, Django, Flask) · Databases · Microprocessor Architecture (Rust) · Mobile App Development (Kotlin) · Internet of Things (Flutter, Firebase, Arduino) · Computer Graphics (OpenGL) · Algorithm Design · Computer Networks · Computer Architecture · Formal Languages & Compilers (Python, YACC)
 
@@ -67,33 +68,41 @@ OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and t
 
 ## 🚀 Projects
 
+### Featured
+
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Monitor.IoT**](https://github.com/mariosakka/monitor.iot) | End-to-end smart home service: devices, deployed server and a control app | Flutter · Arduino · Express · Redis · MongoDB |
+| [**Monitor.IoT**](https://github.com/mariosakka/monitor.iot) | End-to-end smart home service: devices, a deployed server and an app to control and monitor them | Flutter · Arduino · Express · Redis · MongoDB |
 | [**DIY Laptop Cooling Pad**](https://github.com/mariosakka/DIY-Laptop-Cooling-Pad) | Cooling pad controlled by buttons or wirelessly from a desktop app | Rust (embassy-rs) · Python · RP Pico W |
-| [**RecipeGPT**](https://github.com/mariosakka/RecipeGPT-2.0) ([live](https://recipegpt-7d00c.web.app)) | AI recipe generator with accounts, sharing and a live chatbot. [Android version](https://github.com/mariosakka/RecipeGPT) too | React · Spring Boot · Firebase · Docker · GCP |
+| [**RecipeGPT**](https://github.com/mariosakka/RecipeGPT-2.0) ([live](https://recipegpt-7d00c.web.app)) | AI recipe generator with accounts, sharing and a live chatbot, also as an [Android app](https://github.com/mariosakka/RecipeGPT) | React · Spring Boot · Firebase · Docker · GCP |
+| [**vscode-desk**](https://github.com/mariosakka/vscode-desk) | Tabbed bookmark sidebar for VS Code with an embedded MCP server | TypeScript |
+| [**sprouts**](https://github.com/mariosakka/sprouts) | Deterministic botanical SVG art for Vue, React and Angular | TypeScript |
+| [**uni-semester-hub**](https://github.com/mariosakka/uni-semester-hub) | Data-driven semester hub: timetable, calendar, to-dos and course info | Vue 3 · Vite |
+
+<details>
+<summary><b>More projects</b></summary>
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**my-agent-skills**](https://github.com/mariosakka/my-agent-skills) | Reusable skills for Claude Code, Codex, Gemini CLI and others | Python |
 | [**DashGem**](https://github.com/andrauritu/DashGem---BuildWithAi) | Reads car dashboard warning lights from a photo, built at the Build with AI 2025 hackathon | Flutter · Gemini · Express |
 | [**E-Hotel**](https://github.com/mariosakka/E-Hotel) ([live](https://e-hotel-sdm.web.app/)) | Booking platform for a hotel chain | React · Express · Firebase · GCP |
 | [**Red Evil: The Laylasaurus Quest**](https://github.com/mariosakka/Red-Evil-The-Laylasaurus-Quest-2D) | 2D game demo, I did the game mechanics | OpenGL (C++) |
 | [**Acuranics**](https://github.com/Abd210/cancer_project) | Backend developer on a team project | Flutter · Express · Firebase |
 | [**8 Queens**](https://github.com/mariosakka/8-Queens-Problem-Genetic-Algorithms) | Genetic algorithm solutions to the 8 queens problem | Python |
-| [**uni-semester-hub**](https://github.com/mariosakka/uni-semester-hub) | Data-driven semester hub: timetable, calendar, to-dos | Vue 3 · Vite |
-| [**sprouts**](https://github.com/mariosakka/sprouts) | Deterministic botanical SVG art for Vue, React and Angular | TypeScript |
-| [**vscode-desk**](https://github.com/mariosakka/vscode-desk) | Tabbed bookmark sidebar for VS Code with an embedded MCP server | TypeScript |
-| [**my-agent-skills**](https://github.com/mariosakka/my-agent-skills) | Reusable skills for Claude Code, Codex, Gemini CLI and others | Python |
-| [**azure-vm-lifetime-prediction**](https://github.com/mariosakka/azure-vm-lifetime-prediction) | Predict whether an Azure VM lives >24h, with a leak-free pipeline | Python |
-| [**exoplanet-candidate-vetting**](https://github.com/mariosakka/exoplanet-candidate-vetting) | Kepler KOI vetting: rules vs ML, with a leakage audit | Jupyter |
-| [**wildfire-size-prediction**](https://github.com/mariosakka/wildfire-size-prediction) | Predict large US wildfires at discovery | Python |
-| [**bachelor-thesis**](https://github.com/mariosakka/bachelor-thesis) | My BEng thesis | TypeScript |
+| [**ChessAndroidGame**](https://github.com/mariosakka/ChessAndroidGame) | Offline chess game for Android | Android |
+| [**greentext-generator**](https://github.com/mariosakka/greentext-generator) | Web app that generates greentexts from any prompt and given images | Web |
 
-More: my [portfolio site](https://mohamad-mario-sakka.com) (Vue 3), whose source is this repo. University work is in Coursework below.
+</details>
+
+This site's source lives in this repo, and the result is at [mohamad-mario-sakka.com](https://mohamad-mario-sakka.com). Course work is in the next section.
 
 ## 📚 Coursework
 
-Lab and assignment solutions from my studies, by semester.
+Lab and assignment solutions from my studies, by year.
 
 <details>
-<summary><b>MSc Year I, Sem I (AI)</b></summary>
+<summary><b>MSc Artificial Intelligence, Year I, Sem I</b></summary>
 
 - [Data Engineering](https://github.com/mariosakka/data-engineering-labs)
 - [Applied Machine Learning](https://github.com/mariosakka/applied-machine-learning-labs)
@@ -103,7 +112,7 @@ Lab and assignment solutions from my studies, by semester.
 </details>
 
 <details>
-<summary><b>BEng Year IV, Sem II</b></summary>
+<summary><b>Information Engineering Bachelor's, Year IV, Sem II</b></summary>
 
 - [Semantic Web](https://github.com/mariosakka/semantic-web-labs)
 - [Semantic Web, homework 1](https://github.com/mariosakka/semantic-web-hw-1)
@@ -117,7 +126,7 @@ Lab and assignment solutions from my studies, by semester.
 </details>
 
 <details>
-<summary><b>BEng Year IV, Sem I</b></summary>
+<summary><b>Information Engineering Bachelor's, Year IV, Sem I</b></summary>
 
 - [Artificial Intelligence](https://github.com/mariosakka/ai-labs)
 - [Bioinformatics](https://github.com/mariosakka/Bioinformatics)
@@ -132,18 +141,21 @@ Lab and assignment solutions from my studies, by semester.
 </details>
 
 <details>
-<summary><b>BEng Year III, Sem II</b></summary>
+<summary><b>Information Engineering Bachelor's, Year III, Sem II</b></summary>
 
 - [Software Development Methods](https://github.com/mariosakka/SDM-Labs)
 - [Web Programming 2](https://github.com/mariosakka/WP2-Labs)
 - [Functional Programming](https://github.com/mariosakka/fp-source-code)
 - [Neural Networks & Genetic Algorithms](https://github.com/mariosakka/NNGA-Labs)
 - [Human Computer Interaction (AnonDocs)](https://github.com/mariosakka/AnonDocs-HCI-Project)
+- [Web Programming project (RecipeGPT 2.0)](https://github.com/mariosakka/RecipeGPT-2.0)
+- [Software Development Methods project (E-Hotel)](https://github.com/mariosakka/E-Hotel)
+- [Neural Networks & Genetic Algorithms project (8 Queens)](https://github.com/mariosakka/8-Queens-Problem-Genetic-Algorithms)
 
 </details>
 
 <details>
-<summary><b>BEng Year III, Sem I</b></summary>
+<summary><b>Information Engineering Bachelor's, Year III, Sem I</b></summary>
 
 - [Advanced Computer Graphics](https://github.com/mariosakka/ACG-Labs)
 - [ACG 3D game](https://github.com/mariosakka/ACG-3D-Game)
@@ -151,23 +163,33 @@ Lab and assignment solutions from my studies, by semester.
 - [Formal Languages & Compilers](https://github.com/mariosakka/FLC-Lab-Work)
 - [Computer Networks project](https://github.com/mariosakka/depression-symptoms-detection)
 - [Internet of Things project](https://github.com/mariosakka/monitor.iot)
+- [IoT server (Monitor.IoT)](https://github.com/mariosakka/monitor-iot-server)
+- [IoT client (Monitor.IoT)](https://github.com/mariosakka/monitor_iot_client)
+- [Development for Mobile Devices project (RecipeGPT Android)](https://github.com/mariosakka/RecipeGPT)
+- [Advanced Computer Graphics demo (Red Evil)](https://github.com/mariosakka/Red-Evil-The-Laylasaurus-Quest-2D)
 
 </details>
 
 <details>
-<summary><b>BEng Years I–II</b></summary>
+<summary><b>Information Engineering Bachelor's, Year II</b></summary>
 
-- [Programming Languages 1](https://github.com/mariosakka/PL-Labs-HW)
-- [Data Structures & Algorithms](https://github.com/mariosakka/DSA-Labs)
-- [DSA big assignment 1](https://github.com/mariosakka/DSA-Big-HW1)
-- [DSA big assignment 2](https://github.com/mariosakka/DSA-Big-HW2)
-- [Intro to Web Programming (WhatsDown)](https://github.com/mariosakka/WhatsDown-IWP-Project)
-- [Operating Systems 1: DiverseProducts](https://github.com/mariosakka/DiverseProducts-OS1-Project-No.1)
-- [Operating Systems 1: UpbNotes](https://github.com/mariosakka/UpbNotes-OS1-Project-No.2)
-- [Object-Oriented Programming](https://github.com/mariosakka/OOP-HW-Labs)
-- [Databases: EcoLogixHub](https://github.com/mariosakka/EcoLogixHub-DB-Project)
-- [Operating Systems 2](https://github.com/mariosakka/OS2-Labs)
-- [Microprocessor Architecture](https://github.com/mariosakka/Micro-Arch-Labs)
+- [Sem I: Object-Oriented Programming](https://github.com/mariosakka/OOP-HW-Labs)
+- [Sem I: Databases (EcoLogixHub)](https://github.com/mariosakka/EcoLogixHub-DB-Project)
+- [Sem II: Operating Systems 2](https://github.com/mariosakka/OS2-Labs)
+- [Sem II: Microprocessor Architecture project (DIY Laptop Cooling Pad)](https://github.com/mariosakka/DIY-Laptop-Cooling-Pad)
+
+</details>
+
+<details>
+<summary><b>Information Engineering Bachelor's, Year I</b></summary>
+
+- [Sem I: Programming Languages 1](https://github.com/mariosakka/PL-Labs-HW)
+- [Sem I: Operating Systems 1, DiverseProducts](https://github.com/mariosakka/DiverseProducts-OS1-Project-No.1)
+- [Sem I: Operating Systems 1, UpbNotes](https://github.com/mariosakka/UpbNotes-OS1-Project-No.2)
+- [Sem II: Data Structures & Algorithms](https://github.com/mariosakka/DSA-Labs)
+- [Sem II: DSA big assignment 1](https://github.com/mariosakka/DSA-Big-HW1)
+- [Sem II: DSA big assignment 2](https://github.com/mariosakka/DSA-Big-HW2)
+- [Sem II: Intro to Web Programming (WhatsDown)](https://github.com/mariosakka/WhatsDown-IWP-Project)
 
 </details>
 
@@ -183,18 +205,20 @@ Java · C++ · Python · TypeScript · HTML/CSS · React · AngularJS · Spring 
 
 ## 📜 Certifications
 
-| Certification | Issuer |
-| --- | --- |
-| **AI Agent Builder Associate** (Nov 2026) | Microsoft |
-| **AI Transformation Leader** (Nov 2026) | Microsoft |
-| **AI Business Professional** (Nov 2026) | Microsoft |
-| **Azure AI Fundamentals** (Nov 2026) | Microsoft |
-| **Copilot and Agent Administration Fundamentals** (Nov 2026) | Microsoft 365 |
-| **GitHub Foundations** (Nov 2026) | Microsoft |
-| **Azure Fundamentals** (Jul 2026) | Microsoft |
-| The Complete Android 14 & Kotlin Development Masterclass (Jan 2025) | Udemy |
-| Build with AI 2025 Bucharest (hackathon diploma, Apr 2025) | Digital Stack |
-| GDG on Campus Affiliate Letter | GDG Europe |
-| Diploma of Volunteering (POLIFEST 2023) | FILS-UPB |
+Click a logo or a name to open the credential.
+
+| Issuer | Certification | Issued |
+| --- | --- | --- |
+| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/1CDC9DC1E07DACD6"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**AI Agent Builder Associate**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/1CDC9DC1E07DACD6) | Nov 2026 |
+| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/AB9A96DC1471E5AD"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**AI Transformation Leader**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/AB9A96DC1471E5AD) | Nov 2026 |
+| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/AC3E04135363192A"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**AI Business Professional**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/AC3E04135363192A) | Nov 2026 |
+| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/F038DD8616B5423C"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**Azure AI Fundamentals (AI-901)**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/F038DD8616B5423C) | Nov 2026 |
+| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/C8595FAF656581F8"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**Copilot and Agent Administration Fundamentals**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/C8595FAF656581F8) | Nov 2026 |
+| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/56F3344B2157D226"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**GitHub Foundations**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/56F3344B2157D226) | Nov 2026 |
+| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/63FF7F19C5F4B2D"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**Azure Fundamentals**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/63FF7F19C5F4B2D) | Jul 2026 |
+| [![Digital Stack](https://img.shields.io/badge/-Digital%20Stack-444?style=flat-square)](https://learn.digitalstack.ro/mod/linkedincert/verify_certificate.php?code=DMSuUDJRSd) | [Build with AI 2025 Bucharest](https://learn.digitalstack.ro/mod/linkedincert/verify_certificate.php?code=DMSuUDJRSd) (hackathon diploma) | Apr 2025 |
+| [![Udemy](https://img.shields.io/badge/-Udemy-A435F0?logo=udemy&logoColor=white&style=flat-square)](https://www.udemy.com/certificate/UC-db082d31-17b5-4755-934a-cd7e8321da06/) | [The Complete Android 14 & Kotlin Development Masterclass](https://www.udemy.com/certificate/UC-db082d31-17b5-4755-934a-cd7e8321da06/) | Jan 2025 |
+| GDG Europe | GDG on Campus Affiliate Letter | |
+| FILS-UPB | Diploma of Volunteering (POLIFEST 2023) | 2023 |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:50E6FF,100:0078D4&section=footer" width="100%" alt=""/>
