@@ -11,4 +11,4 @@ Static Vue 3 + Vite portfolio, deployed to GitHub Pages. Design: [docs/design/20
 - Animated flower components stay dependency-free and Tailwind-free (they become an npm package later) and export typed props from `src/garden/index.ts`.
 
 ## Commands
-See [README.md](README.md). Tests and enforcement: [docs/testing.md](docs/testing.md). Open issues: [docs/known-issues.md](docs/known-issues.md).
+See [DEVELOPMENT.md](DEVELOPMENT.md). Tests and enforcement: [docs/testing.md](docs/testing.md). Open issues: [docs/known-issues.md](docs/known-issues.md).
