@@ -304,6 +304,6 @@ Click a logo or a name to open the credential.
 | <img src="docs/assets/digitalstack.png" height="22" alt="Digital Stack"> | Build with AI 2025 Bucharest (hackathon diploma) | Apr 2025 |
 | [![Udemy](https://img.shields.io/badge/-Udemy-A435F0?logo=udemy&logoColor=white&style=flat-square)](https://www.udemy.com/certificate/UC-db082d31-17b5-4755-934a-cd7e8321da06/) | [The Complete Android 14 & Kotlin Development Masterclass](https://www.udemy.com/certificate/UC-db082d31-17b5-4755-934a-cd7e8321da06/) | Jan 2025 |
 | <a href="https://drive.google.com/file/d/1h4xS0BGRp8hro8eV2o0bOZ1A4PhONMIW/view"><img src="docs/assets/gdg.svg" height="22" alt="GDG"></a> | [GDG on Campus Affiliate Letter](https://drive.google.com/file/d/1h4xS0BGRp8hro8eV2o0bOZ1A4PhONMIW/view) | |
-| FILS-UPB | [Diploma of Volunteering (POLIFEST 2023)](https://drive.google.com/file/d/1n0xrv3aqMqnX6v79ZDowpCcanhBuyuA6/view?usp=sharing) | 2023 |
+| <a href="https://drive.google.com/file/d/1n0xrv3aqMqnX6v79ZDowpCcanhBuyuA6/view?usp=sharing"><img src="docs/assets/fils.png" height="22" alt="FILS-UPB"></a> | [Diploma of Volunteering (POLIFEST 2023)](https://drive.google.com/file/d/1n0xrv3aqMqnX6v79ZDowpCcanhBuyuA6/view?usp=sharing) | 2023 |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:50E6FF,100:0078D4&section=footer" width="100%" alt=""/>
