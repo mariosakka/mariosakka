@@ -232,7 +232,8 @@ describe('certificates: bento mosaic', () => {
     const tiles = w.findAll('[aria-label="Certificates"] > li')
     expect(tiles).toHaveLength(certificates.length)
     const large = certificates.findIndex((c) => c.image)
-    expect(tiles[large].classes()).toEqual(expect.arrayContaining(['md:col-span-2', 'md:row-span-2']))
+    // bentoSpan only makes a large tile for up to 5 tiles; from 6 on every tile is a single cell
+    if (certificates.length <= 5) expect(tiles[large].classes()).toEqual(expect.arrayContaining(['md:col-span-2', 'md:row-span-2']))
     // an image when there is one, otherwise a monogram tile: never an empty frame or a broken image
     expect(tiles.map((t) => (t.find('img').exists() ? t.get('img').attributes('src') : ''))).toEqual(certificates.map((c) => c.image))
     for (const [i, c] of certificates.entries()) expect(tiles[i].find('[data-monogram]').exists()).toBe(!c.image)

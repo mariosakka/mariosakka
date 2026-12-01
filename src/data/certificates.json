@@ -1,18 +1,143 @@
 [
   {
+    "id": "ai-agent-builder-associate",
+    "title": "Microsoft Certified: AI Agent Builder Associate",
+    "issuer": "Microsoft",
+    "credentialId": "1CDC9DC1E07DACD6",
+    "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/1CDC9DC1E07DACD6",
+    "skills": [
+      "Agents",
+      "Artificial Intelligence"
+    ],
+    "shortDescription": "Issued Nov 2026",
+    "description": "",
+    "longDescription": "Credential ID: 1CDC9DC1E07DACD6. Expires Nov 2027.",
+    "image": ""
+  },
+  {
+    "id": "ai-transformation-leader",
+    "title": "Microsoft Certified: AI Transformation Leader",
+    "issuer": "Microsoft",
+    "credentialId": "AB9A96DC1471E5AD",
+    "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/AB9A96DC1471E5AD",
+    "skills": [
+      "Artificial Intelligence"
+    ],
+    "shortDescription": "Issued Nov 2026",
+    "description": "",
+    "longDescription": "Credential ID: AB9A96DC1471E5AD.",
+    "image": ""
+  },
+  {
+    "id": "ai-business-professional",
+    "title": "Microsoft Certified: AI Business Professional",
+    "issuer": "Microsoft",
+    "credentialId": "AC3E04135363192A",
+    "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/AC3E04135363192A",
+    "skills": [
+      "Artificial Intelligence",
+      "AI for Business"
+    ],
+    "shortDescription": "Issued Nov 2026",
+    "description": "",
+    "longDescription": "Credential ID: AC3E04135363192A.",
+    "image": ""
+  },
+  {
+    "id": "copilot-agent-administration-fundamentals",
+    "title": "Microsoft 365 Certified: Copilot and Agent Administration Fundamentals",
+    "issuer": "Microsoft",
+    "credentialId": "C8595FAF656581F8",
+    "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/C8595FAF656581F8",
+    "skills": [
+      "Microsoft 365 Copilot",
+      "SharePoint"
+    ],
+    "shortDescription": "Issued Nov 2026",
+    "description": "",
+    "longDescription": "Credential ID: C8595FAF656581F8.",
+    "image": ""
+  },
+  {
+    "id": "github-foundations",
+    "title": "GitHub Foundations",
+    "issuer": "Microsoft",
+    "credentialId": "56F3344B2157D226",
+    "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/56F3344B2157D226",
+    "skills": [
+      "GitHub",
+      "Git"
+    ],
+    "shortDescription": "Issued Nov 2026",
+    "description": "",
+    "longDescription": "Credential ID: 56F3344B2157D226.",
+    "image": ""
+  },
+  {
     "id": "azure-ai-fundamentals-ai-901",
     "title": "Microsoft Certified: Azure AI Fundamentals (AI-901)",
     "issuer": "Microsoft",
     "credentialId": "F038DD8616B5423C",
-    "credentialUrl": "",
+    "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/F038DD8616B5423C",
     "skills": [
       "Microsoft Azure",
       "Artificial Intelligence"
     ],
-    "shortDescription": "Earned November 3, 2026",
+    "shortDescription": "Issued Nov 2026",
     "description": "",
     "longDescription": "Credential ID: F038DD8616B5423C. Certification number: 4P4D35-A382FB. Earned on November 3, 2026.",
     "image": ""
+  },
+  {
+    "id": "azure-fundamentals",
+    "title": "Microsoft Certified: Azure Fundamentals",
+    "issuer": "Microsoft",
+    "credentialId": "63FF7F19C5F4B2D",
+    "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/63FF7F19C5F4B2D",
+    "skills": [
+      "Microsoft Azure"
+    ],
+    "shortDescription": "Issued Jul 2026",
+    "description": "",
+    "longDescription": "Credential ID: 63FF7F19C5F4B2D.",
+    "image": ""
+  },
+  {
+    "id": "K8280iw6LGkU3OqHzk5P",
+    "credentialUrl": "https://learn.digitalstack.ro/mod/linkedincert/verify_certificate.php?code=DMSuUDJRSd",
+    "longDescription": "",
+    "title": "Build with AI 2025 Bucharest",
+    "issuer": "Digital Stack",
+    "description": "Certificate of completion for the Build with AI 2025 hackathon.",
+    "credentialId": "DMSuUDJRSd",
+    "skills": [
+      "Gemini SDK",
+      "Google AI Studio",
+      "Kotlin",
+      "Flutter",
+      "ExpressJS",
+      "GitHub"
+    ],
+    "shortDescription": "Diploma for participating at the Build with AI 2025 hackathon, issued Apr 2025",
+    "image": "/img/certificate-image_1750897678868.webp"
+  },
+  {
+    "id": "ijGIohjwGu7NkL7ZJpYn",
+    "credentialId": "UC-db082d31-17b5-4755-934a-cd7e8321da06",
+    "credentialUrl": "https://www.udemy.com/certificate/UC-db082d31-17b5-4755-934a-cd7e8321da06/",
+    "skills": [
+      "Kotlin",
+      "Android SDK",
+      "XML",
+      "Jetpack Compose",
+      "MVVM"
+    ],
+    "title": "The Complete Android 14 & Kotlin Development Masterclass",
+    "shortDescription": "Completed this android app development with Kotlin course, issued Jan 2025",
+    "issuer": "Udemy",
+    "description": "Learned about app development in Kotlin for Android devices, using old Android Views but also Jetpack Compose.",
+    "image": "/img/certificate-image_1750892247011.webp",
+    "longDescription": ""
   },
   {
     "id": "A63w2c7ryuFOEH7Z4Wtw",
@@ -33,43 +158,6 @@
     "credentialUrl": "",
     "shortDescription": "Recognition of my activity as part of the core team in Google Developer Groups on Campus UNSTPB",
     "title": "GDG on Campus Affiliate Letter"
-  },
-  {
-    "id": "K8280iw6LGkU3OqHzk5P",
-    "credentialUrl": "https://learn.digitalstack.ro/mod/linkedincert/verify_certificate.php?code=DMSuUDJRSd",
-    "longDescription": "",
-    "title": "Build with AI 2025 Bucharest",
-    "issuer": "Digital Stack",
-    "description": "Certificate of completion for the Build with AI 2025 hackathon.",
-    "credentialId": "DMSuUDJRSd",
-    "skills": [
-      "Gemini SDK",
-      "Google AI Studio",
-      "Kotlin",
-      "Flutter",
-      "ExpressJS",
-      "GitHub"
-    ],
-    "shortDescription": "Diploma for participating at the Build with AI 2025 hackathon",
-    "image": "/img/certificate-image_1750897678868.webp"
-  },
-  {
-    "id": "ijGIohjwGu7NkL7ZJpYn",
-    "credentialId": "UC-db082d31-17b5-4755-934a-cd7e8321da06",
-    "credentialUrl": "https://www.udemy.com/certificate/UC-db082d31-17b5-4755-934a-cd7e8321da06/",
-    "skills": [
-      "Kotlin",
-      "Android SDK",
-      "XML",
-      "Jetpack Compose",
-      "MVVM"
-    ],
-    "title": "The Complete Android 14 & Kotlin Development Masterclass",
-    "shortDescription": "Completed this android app development with Kotlin course",
-    "issuer": "Udemy",
-    "description": "Learned about app development in Kotlin for Android devices, using old Android Views but also Jetpack Compose.",
-    "image": "/img/certificate-image_1750892247011.webp",
-    "longDescription": ""
   },
   {
     "id": "zPgnzjEjzfp8LRYzg7Bd",
