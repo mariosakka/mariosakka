@@ -40,8 +40,10 @@ You can check out my projects and my solutions to university assignments below.
 
 ## 🎓 Education
 
+<img src="docs/assets/cards/edu-msc.svg" width="100%" alt="MSc in Artificial Intelligence, University Politehnica of Bucharest, Sep 2026 – Jul 2028. Open for subjects.">
+
 <details>
-<summary><img src="docs/assets/cards/edu-msc.svg" width="96%" alt="MSc in Artificial Intelligence, University Politehnica of Bucharest, Sep 2026 – Jul 2028. Open for subjects."></summary>
+<summary><b>Subjects</b></summary>
 
 - Data Engineering & Data Management for Engineering
 - Applied Machine Learning in Engineering
@@ -50,8 +52,10 @@ You can check out my projects and my solutions to university assignments below.
 
 </details>
 
+<img src="docs/assets/cards/edu-bachelor.svg" width="100%" alt="Bachelor's in Information Engineering, University Politehnica of Bucharest, Oct 2022 – Jul 2026. Open for subjects.">
+
 <details>
-<summary><img src="docs/assets/cards/edu-bachelor.svg" width="96%" alt="Bachelor's in Information Engineering, University Politehnica of Bucharest, Oct 2022 – Jul 2026. Open for subjects."></summary>
+<summary><b>Subjects</b></summary>
 
 <img src="https://skillicons.dev/icons?i=c,cpp,py,django,flask,bash,rust,kotlin,flutter,firebase,arduino,mysql&amp;perline=12" height="32" alt="">
 
@@ -68,8 +72,10 @@ You can check out my projects and my solutions to university assignments below.
 
 </details>
 
+<img src="docs/assets/cards/edu-highschool.svg" width="100%" alt="Baccalaureate, Scientific Stream, Jerusalem School of Bucharest, Sep 2018 – Jul 2022. Open for subjects.">
+
 <details>
-<summary><img src="docs/assets/cards/edu-highschool.svg" width="96%" alt="Baccalaureate, Scientific Stream, Jerusalem School of Bucharest, Sep 2018 – Jul 2022. Open for subjects."></summary>
+<summary><b>Subjects</b></summary>
 
 - Physics
 - Maths
@@ -201,6 +207,8 @@ Lab and assignment solutions from my studies, by year and semester.
 - [Internet of Things project](https://github.com/mariosakka/monitor.iot)
 - [IoT server (Monitor.IoT)](https://github.com/mariosakka/monitor-iot-server)
 - [IoT client (Monitor.IoT)](https://github.com/mariosakka/monitor_iot_client)
+- [Internet of Things project (ESP32 door lock)](https://github.com/mariosakka/door-lock-iot)
+- [Development for Mobile Devices: RecipeGPT backend server (Express, OpenAI API)](https://github.com/mariosakka/recipe-provider-web-server)
 
 </details>
 
