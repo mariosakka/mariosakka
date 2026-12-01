@@ -40,7 +40,7 @@ You can check out my projects and my solutions to university assignments below.
 
 ## 🎓 Education
 
-<img src="docs/assets/cards/edu-msc.svg" width="100%" alt="MSc in Artificial Intelligence, University Politehnica of Bucharest, Sep 2026 – Jul 2028. Open for subjects.">
+<img src="docs/assets/cards/edu-msc.svg" width="100%" alt="MSc in Artificial Intelligence, University Politehnica of Bucharest, Sep 2026 – Jul 2028.">
 
 <details>
 <summary><b>Subjects</b></summary>
@@ -52,7 +52,7 @@ You can check out my projects and my solutions to university assignments below.
 
 </details>
 
-<img src="docs/assets/cards/edu-bachelor.svg" width="100%" alt="Bachelor's in Information Engineering, University Politehnica of Bucharest, Oct 2022 – Jul 2026. Open for subjects.">
+<img src="docs/assets/cards/edu-bachelor.svg" width="100%" alt="Bachelor's in Information Engineering, University Politehnica of Bucharest, Oct 2022 – Jul 2026.">
 
 <details>
 <summary><b>Subjects</b></summary>
@@ -72,7 +72,7 @@ You can check out my projects and my solutions to university assignments below.
 
 </details>
 
-<img src="docs/assets/cards/edu-highschool.svg" width="100%" alt="Baccalaureate, Scientific Stream, Jerusalem School of Bucharest, Sep 2018 – Jul 2022. Open for subjects.">
+<img src="docs/assets/cards/edu-highschool.svg" width="100%" alt="Baccalaureate, Scientific Stream, Jerusalem School of Bucharest, Sep 2018 – Jul 2022.">
 
 <details>
 <summary><b>Subjects</b></summary>
