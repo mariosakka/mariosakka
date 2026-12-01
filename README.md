@@ -80,7 +80,7 @@ OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and t
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/Red-Evil-The-Laylasaurus-Quest-2D">Red Evil: Laylasaurus Quest</a></h4>
 <p>2D OpenGL game demo where a student's friend turns into a dinosaur.</p>
-<img src="https://skillicons.dev/icons?i=cpp&amp;perline=5" height="32" alt=""><img src="docs/assets/opengl.svg" height="32" alt="OpenGL">
+<img src="https://skillicons.dev/icons?i=cpp&amp;perline=5" height="32" alt="">&nbsp;&nbsp;<img src="docs/assets/opengl.svg" height="32" alt="OpenGL">
 </td>
 <td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/semantic-web-hw-2">Semantic Book Recommender</a></h4>
@@ -110,22 +110,70 @@ OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and t
 <details>
 <summary><b>More projects</b></summary>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Monitor.IoT**](https://github.com/mariosakka/monitor.iot) | End-to-end smart home service: devices, a deployed server and an app to control and monitor them | Flutter · Arduino · Express · Redis · MongoDB |
-| [**sprouts**](https://github.com/mariosakka/sprouts) | Deterministic botanical SVG art for Vue, React and Angular | TypeScript |
-| [**uni-semester-hub**](https://github.com/mariosakka/uni-semester-hub) | Data-driven semester hub: timetable, calendar, to-dos and course info | Vue 3 · Vite |
-| [**my-agent-skills**](https://github.com/mariosakka/my-agent-skills) | Reusable skills for Claude Code, Codex, Gemini CLI and others | Python |
-| [**DashGem**](https://github.com/andrauritu/DashGem---BuildWithAi) | Reads car dashboard warning lights from a photo, built at the Build with AI 2025 hackathon | Flutter · Gemini · Express |
-| [**E-Hotel**](https://github.com/mariosakka/E-Hotel) | Booking platform for a hotel chain | React · Express · Firebase · GCP |
-| [**Acuranics**](https://github.com/Abd210/cancer_project) | Backend developer on a team project | Flutter · Express · Firebase |
-| [**8 Queens**](https://github.com/mariosakka/8-Queens-Problem-Genetic-Algorithms) | Genetic algorithm solutions to the 8 queens problem | Python |
-| [**ChessAndroidGame**](https://github.com/mariosakka/ChessAndroidGame) | Offline chess game for Android | Android |
-| [**greentext-generator**](https://github.com/mariosakka/greentext-generator) | Web app that generates greentexts from any prompt and given images | Web |
+<table>
+<tr>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/monitor.iot">Monitor.IoT</a></h4>
+<p>Smart home system: devices, a server and an app to monitor and control them.</p>
+<img src="https://skillicons.dev/icons?i=flutter,arduino,express,redis,mongodb&amp;perline=5" height="32" alt="">
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/sprouts">Sprouts</a></h4>
+<p>Generates deterministic botanical SVG art for Vue, React and Angular.</p>
+<img src="https://skillicons.dev/icons?i=ts,vue,react,angular&amp;perline=5" height="32" alt="">
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/uni-semester-hub">Uni Semester Hub</a></h4>
+<p>Semester hub with a timetable, calendar, to-dos and course info.</p>
+<img src="https://skillicons.dev/icons?i=vue,vite&amp;perline=5" height="32" alt="">
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/my-agent-skills">Agent Skills</a></h4>
+<p>Reusable skills for Claude Code, Codex, Gemini CLI and other agents.</p>
+<img src="https://skillicons.dev/icons?i=py,bash&amp;perline=5" height="32" alt="">
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/andrauritu/DashGem---BuildWithAi">DashGem</a></h4>
+<p>Reads car dashboard warning lights from a photo, built at a hackathon.</p>
+<img src="https://skillicons.dev/icons?i=flutter,kotlin,express&amp;perline=5" height="32" alt="">
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/E-Hotel">E-Hotel</a></h4>
+<p>Booking platform for a hotel chain, built as a university project.</p>
+<img src="https://skillicons.dev/icons?i=react,express,firebase,gcp,docker&amp;perline=5" height="32" alt="">
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/Abd210/cancer_project">Acuranics</a></h4>
+<p>Team project where I built the backend for the Flutter app.</p>
+<img src="https://skillicons.dev/icons?i=flutter,express,firebase&amp;perline=5" height="32" alt="">
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/8-Queens-Problem-Genetic-Algorithms">8 Queens</a></h4>
+<p>Genetic algorithm solutions to the classic 8 queens problem.</p>
+<img src="https://skillicons.dev/icons?i=py&amp;perline=5" height="32" alt="">
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/ChessAndroidGame">Chess for Android</a></h4>
+<p>Chess game for Android that works offline, for now, with no server.</p>
+<img src="https://skillicons.dev/icons?i=kotlin&amp;perline=5" height="32" alt="">
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/greentext-generator">Greentext Generator</a></h4>
+<p>Web app that generates greentexts from any prompt and given images.</p>
+<img src="https://skillicons.dev/icons?i=js,html&amp;perline=5" height="32" alt="">
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
 
 </details>
-
-This site's source lives in this repo, and the result is at [mohamad-mario-sakka.com](https://mohamad-mario-sakka.com). Course work is in the next section.
 
 ## 📚 Coursework
 
