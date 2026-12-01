@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=0078D4&center=true&vCenter=true&width=560&lines=Cloud+Solution+Architect+%40+Microsoft;AI+MSc+%40+Politehnica+Bucharest;Web+%C2%B7+Apps+%C2%B7+Embedded+%C2%B7+AI)](https://git.io/typing-svg)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=0078D4&center=true&vCenter=true&width=560&lines=Cloud+Solution+Architect+%40+Microsoft;AI+MSc+%40+Politehnica+Bucharest;Web+%C2%B7+Apps+%C2%B7+Embedded+%C2%B7+AI)
 
 <a href="https://mohamad-mario-sakka.com"><img src="docs/assets/portfolio.svg" height="22" align="absmiddle" alt=""> <b>Portfolio</b></a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
