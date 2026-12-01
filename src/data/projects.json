@@ -14,7 +14,7 @@
       "Google Cloud Platform"
     ],
     "githubUrl": "https://github.com/mariosakka/RecipeGPT-2.0",
-    "liveUrl": "https://recipegpt-7d00c.web.app",
+    "liveUrl": "",
     "category": "Web",
     "description": "A web app that allows users to generate recipes based on queries they input, using OpenAI's API. \n\nUsers have to create accounts in order to be able to save the recipes on the database and also share them with others. \n\nThey can also ask for live assistance from a chatbot if they're trying to follow a recipe and get stuck. ",
     "socialMedia": [],
@@ -151,7 +151,7 @@
     "socialMedia": [],
     "description": "E-Hotel is a private prototype reservation platform for a fictional hotel chain. It showcases a complete software development lifecycle, from business analysis and UML modeling to a working implementation using modern web technologies, containerization, and cloud deployment.",
     "category": "Web",
-    "liveUrl": "https://e-hotel-sdm.web.app/",
+    "liveUrl": "",
     "shortDescription": "A simple implementation of a booking platform for a hotel chain",
     "githubUrl": "https://github.com/mariosakka/E-Hotel",
     "teamType": "single",
