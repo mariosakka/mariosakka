@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 92" role="img" aria-label="Build with AI 2025 Bucharest (hackathon diploma), Digital Stack · Apr 2025">
+<style>
+.bg{fill:rgba(0,0,0,.045)}.n{fill:#1f2328}.r{fill:#3d444d}.m{fill:#656d76}
+@media (prefers-color-scheme:dark){.bg{fill:rgba(255,255,255,.06)}.n{fill:#f0f6fc}.r{fill:#d1d7e0}.m{fill:#9198a1}}
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+</style>
+<g><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.24s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.7s" begin="0.24s" fill="freeze"/>
+<rect class="bg" x="2" y="4" width="416" height="84" rx="14"/>
+<rect x="16" y="18" width="56" height="56" rx="11" fill="#fff"/><image x="22" y="24" width="44" height="44" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAInSURBVHgB7VY7LENRGP4rHYhHwiLRTSV0YNOEgUFpbGUiiM2gLAweMRk8hlo8EotoRJjaGkVj6CLaDUk7tLZKGCrxSMc636nTnntv9boDXe6XNO059/zn//7vf/RacgxUQVRRhWESMAmYBCpOwCovvOtHFH9Mk625SXPQ0WojZ5edXD2dP14WvUvS7uklJVJP9PaZ5XsNtTXcboDZjQ52a2ws8iScWtpnl6SoHEDuZHtWQzJ888AD0LO9Pl5T7BlOQfo5Qx6vjxJMKRkbhyGVs0YWfbVib9SlowDkf//Iag7FU2nyX0SY81fJQTEaSD+1dFB4NjfhpvlJd9E2xGxfMkw5b3kCelCnCKlwdrVx4lBFwGFvodUZD3+mB0MpmJ9wK9a332SgBopNIM6KEIq0Dy9w0oGrGE+dLgEcEh9RxTJKdQcA55uLYzzvakCxlZ0zTigYjmqeK9pwmR0UEqN11DkrRUoA7YlWRT0EwjFNNyGoZd85b0dZLSsZgD8YUawdrS2KdX1dDY0MOvkHZEEmyORHiwpgPe3p0yeAbhB5wzcqWb4Icrt6i0MJAwiXowMwcBAlVEHaZDs1DA8igdDeIqt2G/8NcvIcgPMOe14deSoCaF25lgylAEDkWwvjBed55Pi+mBN5+bWBoIvUhWzVcybA/ws67TQy5FQUETDt6edyQ4nofZK3ofoenJFzL2D5q7diUT8oTDXhfyHwW5gvJCYBk4BJ4AuLM/88LybyDQAAAABJRU5ErkJggg=="/>
+<text class="n" x="88" y="31" font-size="14" font-weight="700">Build with AI 2025 Bucharest</text><text class="n" x="88" y="50" font-size="14" font-weight="700">(hackathon diploma)</text><text class="m" x="88" y="71" font-size="12">Digital Stack · Apr 2025</text>
+</g>
+</svg>

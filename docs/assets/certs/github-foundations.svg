@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 92" role="img" aria-label="GitHub Foundations, Microsoft · Nov 2026">
+<style>
+.bg{fill:rgba(0,0,0,.045)}.n{fill:#1f2328}.r{fill:#3d444d}.m{fill:#656d76}
+@media (prefers-color-scheme:dark){.bg{fill:rgba(255,255,255,.06)}.n{fill:#f0f6fc}.r{fill:#d1d7e0}.m{fill:#9198a1}}
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+</style>
+<g><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.08s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.7s" begin="0.08s" fill="freeze"/>
+<rect class="bg" x="2" y="4" width="416" height="84" rx="14"/>
+<rect x="16" y="18" width="56" height="56" rx="11" fill="#fff"/><image x="22" y="24" width="44" height="44" preserveAspectRatio="xMidYMid meet" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMyAyMyI+PHBhdGggZmlsbD0iI2YyNTAyMiIgZD0iTTAgMGgxMXYxMUgweiIvPjxwYXRoIGZpbGw9IiM3ZmJhMDAiIGQ9Ik0xMiAwaDExdjExSDEyeiIvPjxwYXRoIGZpbGw9IiMwMGE0ZWYiIGQ9Ik0wIDEyaDExdjExSDB6Ii8+PHBhdGggZmlsbD0iI2ZmYjkwMCIgZD0iTTEyIDEyaDExdjExSDEyeiIvPjwvc3ZnPgo="/>
+<text class="n" x="88" y="40" font-size="14" font-weight="700">GitHub Foundations</text><text class="m" x="88" y="62" font-size="12">Microsoft · Nov 2026</text>
+</g>
+</svg>

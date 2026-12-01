@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 92" role="img" aria-label="The Complete Android 14 &amp; Kotlin Development Masterclass, Udemy · Jan 2025">
+<style>
+.bg{fill:rgba(0,0,0,.045)}.n{fill:#1f2328}.r{fill:#3d444d}.m{fill:#656d76}
+@media (prefers-color-scheme:dark){.bg{fill:rgba(255,255,255,.06)}.n{fill:#f0f6fc}.r{fill:#d1d7e0}.m{fill:#9198a1}}
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+</style>
+<g><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.7s" begin="0.0s" fill="freeze"/>
+<rect class="bg" x="2" y="4" width="416" height="84" rx="14"/>
+<rect x="16" y="18" width="56" height="56" rx="11" fill="#A435F0"/><image x="25" y="27" width="38" height="38" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VWRlbXk8L3RpdGxlPjxwYXRoIGQ9Ik0xMiAwTDUuODEgMy41NzN2My41NzRsNi4xODktMy41NzQgNi4xOTEgMy41NzRWMy41NzN6TTUuODEgMTAuMTQ4djguMTQ0YzAgMS44NS41ODkgMy4yNDMgMS43NDEgNC4yMzRTMTAuMTc3IDI0IDExLjk3MyAyNHMzLjI2OS0uNDgyIDQuNDQ4LTEuNDc0YzEuMTc5LS45OTEgMS43NjgtMi40MzkgMS43NjgtNC4zMTR2LTguMDY0aC0zLjI0MnY3Ljg1YzAgMi4wMzYtMS41MDkgMy4wNTUtMi45NDggMy4wNTUtMS40MjggMC0yLjk0Ny0uOTkxLTIuOTQ3LTMuMDI3di03Ljg3OHoiLz48L3N2Zz4="/>
+<text class="n" x="88" y="31" font-size="14" font-weight="700">The Complete Android 14 &amp; Kotlin</text><text class="n" x="88" y="50" font-size="14" font-weight="700">Development Masterclass</text><text class="m" x="88" y="71" font-size="12">Udemy · Jan 2025</text>
+</g>
+</svg>

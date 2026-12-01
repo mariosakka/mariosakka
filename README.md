@@ -71,108 +71,26 @@ OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and t
 
 ### Featured
 
-<table>
-<tr>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/RecipeGPT-2.0">RecipeGPT</a></h4>
-<p>AI recipe generator with saved recipes, sharing and a cooking chatbot.</p>
-<img src="https://skillicons.dev/icons?i=react,spring,firebase,docker,gcp&amp;perline=5" height="32" alt="">
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/Red-Evil-The-Laylasaurus-Quest-2D">Red Evil: Laylasaurus Quest</a></h4>
-<p>2D OpenGL game demo where a student's friend turns into a dinosaur.</p>
-<img src="https://skillicons.dev/icons?i=cpp&amp;perline=5" height="32" alt="">&nbsp;&nbsp;<img src="docs/assets/opengl.svg" height="32" alt="OpenGL">
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/semantic-web-hw-2">Semantic Book Recommender</a></h4>
-<p>Book recommender on an RDF/OWL graph, with a RAG chatbot over Elasticsearch.</p>
-<img src="https://skillicons.dev/icons?i=java,spring,elasticsearch,gradle,docker&amp;perline=5" height="32" alt="">
-</td>
-</tr>
-<tr>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/Order-Email-Processing-Automation-RPA">Order Email Automation Bot</a></h4>
-<p>UiPath robot that turns order emails into restock spreadsheet updates.</p>
-<img src="docs/assets/uipath.svg" height="32" alt="UiPath">
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/DIY-Laptop-Cooling-Pad">Wireless Laptop Cooling Pad</a></h4>
-<p>Rust-powered cooling pad on a Pico W, run by buttons or a desktop app.</p>
-<img src="https://skillicons.dev/icons?i=rust,py&amp;perline=5" height="32" alt="">
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/vscode-desk">VS Code Desk</a></h4>
-<p>Tabbed bookmark sidebar for VS Code with an embedded MCP server.</p>
-<img src="https://skillicons.dev/icons?i=ts&amp;perline=5" height="32" alt="">
-</td>
-</tr>
-</table>
+<a href="https://github.com/mariosakka/RecipeGPT-2.0"><img src="docs/assets/projects/recipegpt.svg" width="32%" alt="RecipeGPT"></a>
+<a href="https://github.com/mariosakka/Red-Evil-The-Laylasaurus-Quest-2D"><img src="docs/assets/projects/red-evil.svg" width="32%" alt="Red Evil: Laylasaurus Quest"></a>
+<a href="https://github.com/mariosakka/semantic-web-hw-2"><img src="docs/assets/projects/semantic-book.svg" width="32%" alt="Semantic Book Recommender"></a>
+<a href="https://github.com/mariosakka/Order-Email-Processing-Automation-RPA"><img src="docs/assets/projects/order-email-bot.svg" width="32%" alt="Order Email Automation Bot"></a>
+<a href="https://github.com/mariosakka/DIY-Laptop-Cooling-Pad"><img src="docs/assets/projects/cooling-pad.svg" width="32%" alt="Wireless Laptop Cooling Pad"></a>
+<a href="https://github.com/mariosakka/vscode-desk"><img src="docs/assets/projects/vscode-desk.svg" width="32%" alt="VS Code Desk"></a>
 
 <details>
 <summary><b>More projects</b></summary>
 
-<table>
-<tr>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/monitor.iot">Monitor.IoT</a></h4>
-<p>Smart home system: devices, a server and an app to monitor and control them.</p>
-<img src="https://skillicons.dev/icons?i=flutter,arduino,express,redis,mongodb&amp;perline=5" height="32" alt="">
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/sprouts">Sprouts</a></h4>
-<p>Generates deterministic botanical SVG art for Vue, React and Angular.</p>
-<img src="https://skillicons.dev/icons?i=ts,vue,react,angular&amp;perline=5" height="32" alt="">
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/uni-semester-hub">Uni Semester Hub</a></h4>
-<p>Semester hub with a timetable, calendar, to-dos and course info.</p>
-<img src="https://skillicons.dev/icons?i=vue,vite&amp;perline=5" height="32" alt="">
-</td>
-</tr>
-<tr>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/my-agent-skills">Agent Skills</a></h4>
-<p>Reusable skills for Claude Code, Codex, Gemini CLI and other agents.</p>
-<img src="https://skillicons.dev/icons?i=py,bash&amp;perline=5" height="32" alt="">
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/andrauritu/DashGem---BuildWithAi">DashGem</a></h4>
-<p>Reads car dashboard warning lights from a photo, built at a hackathon.</p>
-<img src="https://skillicons.dev/icons?i=flutter,kotlin,express&amp;perline=5" height="32" alt="">
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/E-Hotel">E-Hotel</a></h4>
-<p>Booking platform for a hotel chain, built as a university project.</p>
-<img src="https://skillicons.dev/icons?i=react,express,firebase,gcp,docker&amp;perline=5" height="32" alt="">
-</td>
-</tr>
-<tr>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/Abd210/cancer_project">Acuranics</a></h4>
-<p>Team project where I built the backend for the Flutter app.</p>
-<img src="https://skillicons.dev/icons?i=flutter,express,firebase&amp;perline=5" height="32" alt="">
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/8-Queens-Problem-Genetic-Algorithms">8 Queens</a></h4>
-<p>Genetic algorithm solutions to the classic 8 queens problem.</p>
-<img src="https://skillicons.dev/icons?i=py&amp;perline=5" height="32" alt="">
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/ChessAndroidGame">Chess for Android</a></h4>
-<p>Chess game for Android that works offline, for now, with no server.</p>
-<img src="https://skillicons.dev/icons?i=kotlin&amp;perline=5" height="32" alt="">
-</td>
-</tr>
-<tr>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/greentext-generator">Greentext Generator</a></h4>
-<p>Web app that generates greentexts from any prompt and given images.</p>
-<img src="https://skillicons.dev/icons?i=js,html&amp;perline=5" height="32" alt="">
-</td>
-<td width="33%"></td>
-<td width="33%"></td>
-</tr>
-</table>
+<a href="https://github.com/mariosakka/monitor.iot"><img src="docs/assets/projects/monitor-iot.svg" width="32%" alt="Monitor.IoT"></a>
+<a href="https://github.com/mariosakka/sprouts"><img src="docs/assets/projects/sprouts.svg" width="32%" alt="Sprouts"></a>
+<a href="https://github.com/mariosakka/uni-semester-hub"><img src="docs/assets/projects/semester-hub.svg" width="32%" alt="Uni Semester Hub"></a>
+<a href="https://github.com/mariosakka/my-agent-skills"><img src="docs/assets/projects/agent-skills.svg" width="32%" alt="Agent Skills"></a>
+<a href="https://github.com/andrauritu/DashGem---BuildWithAi"><img src="docs/assets/projects/dashgem.svg" width="32%" alt="DashGem"></a>
+<a href="https://github.com/mariosakka/E-Hotel"><img src="docs/assets/projects/e-hotel.svg" width="32%" alt="E-Hotel"></a>
+<a href="https://github.com/Abd210/cancer_project"><img src="docs/assets/projects/acuranics.svg" width="32%" alt="Acuranics"></a>
+<a href="https://github.com/mariosakka/8-Queens-Problem-Genetic-Algorithms"><img src="docs/assets/projects/8-queens.svg" width="32%" alt="8 Queens"></a>
+<a href="https://github.com/mariosakka/ChessAndroidGame"><img src="docs/assets/projects/chess-android.svg" width="32%" alt="Chess for Android"></a>
+<a href="https://github.com/mariosakka/greentext-generator"><img src="docs/assets/projects/greentext.svg" width="32%" alt="Greentext Generator"></a>
 
 </details>
 
@@ -335,30 +253,20 @@ Lab and assignment solutions from my studies, by year and semester.
 
 ## 🧰 Skills
 
-<div align="center">
-
-[![skills](https://skillicons.dev/icons?i=java,cpp,py,ts,html,css,react,angular,spring,express,gcp,azure,github,rust,kotlin,flutter,firebase,docker,mongodb,mysql,redis,php&perline=11)](https://skillicons.dev)
-
-</div>
-
-Java · C++ · Python · TypeScript · HTML/CSS · React · AngularJS · Spring Boot · Express · Google Cloud Platform · Microsoft Azure · Microsoft 365 Copilot · Magento · OpenCart · GitHub · Rust · Kotlin · Flutter · Firebase · Docker · MongoDB · MySQL · Prisma · Redis · Grafana K6 · PHP · Linux
+<img src="docs/assets/skills.svg" width="100%" alt="Java, C++, Python, TypeScript, HTML, CSS, React, AngularJS, Spring Boot, Express, Google Cloud, Azure, Microsoft 365 Copilot, Magento, OpenCart, GitHub, Rust, Kotlin, Flutter, Firebase, Docker, MongoDB, MySQL, Prisma, Redis, Grafana k6, PHP, Linux">
 
 ## 📜 Certifications
 
-Click a logo or a name to open the credential.
-
-| Issuer | Certification | Issued |
-| --- | --- | --- |
-| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/1CDC9DC1E07DACD6"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**AI Agent Builder Associate**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/1CDC9DC1E07DACD6) | Nov 2026 |
-| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/AB9A96DC1471E5AD"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**AI Transformation Leader**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/AB9A96DC1471E5AD) | Nov 2026 |
-| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/AC3E04135363192A"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**AI Business Professional**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/AC3E04135363192A) | Nov 2026 |
-| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/F038DD8616B5423C"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**Azure AI Fundamentals (AI-901)**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/F038DD8616B5423C) | Nov 2026 |
-| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/C8595FAF656581F8"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**Copilot and Agent Administration Fundamentals**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/C8595FAF656581F8) | Nov 2026 |
-| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/56F3344B2157D226"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**GitHub Foundations**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/56F3344B2157D226) | Nov 2026 |
-| <a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/63FF7F19C5F4B2D"><img src="docs/assets/microsoft.svg" height="18" alt="Microsoft"></a> | [**Azure Fundamentals**](https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/63FF7F19C5F4B2D) | Jul 2026 |
-| <img src="docs/assets/digitalstack.png" height="22" alt="Digital Stack"> | Build with AI 2025 Bucharest (hackathon diploma) | Apr 2025 |
-| [![Udemy](https://img.shields.io/badge/-Udemy-A435F0?logo=udemy&logoColor=white&style=flat-square)](https://www.udemy.com/certificate/UC-db082d31-17b5-4755-934a-cd7e8321da06/) | [The Complete Android 14 & Kotlin Development Masterclass](https://www.udemy.com/certificate/UC-db082d31-17b5-4755-934a-cd7e8321da06/) | Jan 2025 |
-| <a href="https://drive.google.com/file/d/1h4xS0BGRp8hro8eV2o0bOZ1A4PhONMIW/view"><img src="docs/assets/gdg.svg" height="22" alt="GDG"></a> | [GDG on Campus Affiliate Letter](https://drive.google.com/file/d/1h4xS0BGRp8hro8eV2o0bOZ1A4PhONMIW/view) | 2025 |
-| <a href="https://drive.google.com/file/d/1n0xrv3aqMqnX6v79ZDowpCcanhBuyuA6/view?usp=sharing"><img src="docs/assets/fils.png" height="22" alt="FILS-UPB"></a> | [Diploma of Volunteering (POLIFEST 2023)](https://drive.google.com/file/d/1n0xrv3aqMqnX6v79ZDowpCcanhBuyuA6/view?usp=sharing) | 2023 |
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/1CDC9DC1E07DACD6"><img src="docs/assets/certs/ai-agent-builder.svg" width="49%" alt="AI Agent Builder Associate"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/AB9A96DC1471E5AD"><img src="docs/assets/certs/ai-transformation-leader.svg" width="49%" alt="AI Transformation Leader"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/AC3E04135363192A"><img src="docs/assets/certs/ai-business-professional.svg" width="49%" alt="AI Business Professional"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/F038DD8616B5423C"><img src="docs/assets/certs/azure-ai-fundamentals.svg" width="49%" alt="Azure AI Fundamentals (AI-901)"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/C8595FAF656581F8"><img src="docs/assets/certs/copilot-admin.svg" width="49%" alt="Copilot and Agent Administration Fundamentals"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/56F3344B2157D226"><img src="docs/assets/certs/github-foundations.svg" width="49%" alt="GitHub Foundations"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/mariosakka/63FF7F19C5F4B2D"><img src="docs/assets/certs/azure-fundamentals.svg" width="49%" alt="Azure Fundamentals"></a>
+<img src="docs/assets/certs/build-with-ai.svg" width="49%" alt="Build with AI 2025 Bucharest (hackathon diploma)">
+<a href="https://www.udemy.com/certificate/UC-db082d31-17b5-4755-934a-cd7e8321da06/"><img src="docs/assets/certs/android-kotlin.svg" width="49%" alt="The Complete Android 14 &amp; Kotlin Development Masterclass"></a>
+<a href="https://drive.google.com/file/d/1h4xS0BGRp8hro8eV2o0bOZ1A4PhONMIW/view"><img src="docs/assets/certs/gdg-letter.svg" width="49%" alt="GDG on Campus Affiliate Letter"></a>
+<a href="https://drive.google.com/file/d/1n0xrv3aqMqnX6v79ZDowpCcanhBuyuA6/view?usp=sharing"><img src="docs/assets/certs/fils-diploma.svg" width="49%" alt="Diploma of Volunteering (POLIFEST 2023)"></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:50E6FF,100:0078D4&section=footer" width="100%" alt=""/>
