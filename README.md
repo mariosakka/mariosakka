@@ -73,36 +73,36 @@ OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and t
 <table>
 <tr>
 <td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/monitor.iot">Monitor.IoT</a></h4>
-<img src="https://skillicons.dev/icons?i=flutter,arduino,express,redis,mongodb&amp;perline=5" height="32" alt="">
-<p>End-to-end smart home service: devices, a deployed server and an app to control and monitor them.</p>
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/DIY-Laptop-Cooling-Pad">DIY Laptop Cooling Pad</a></h4>
-<img src="https://skillicons.dev/icons?i=rust,py&amp;perline=5" height="32" alt="">
-<p>Cooling pad controlled by buttons or wirelessly from a desktop app.</p>
-</td>
-<td valign="top" width="33%">
 <h4><a href="https://github.com/mariosakka/RecipeGPT-2.0">RecipeGPT</a></h4>
 <img src="https://skillicons.dev/icons?i=react,spring,firebase,docker,gcp&amp;perline=5" height="32" alt="">
-<p>AI recipe generator with accounts, sharing and an in-app chatbot, also as an <a href="https://github.com/mariosakka/RecipeGPT">Android app</a>.</p>
+<p>AI recipe generator: sign in, save and share recipes, and ask a chatbot for help while you cook. Also built as an <a href="https://github.com/mariosakka/RecipeGPT">Android app</a>.</p>
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/Red-Evil-The-Laylasaurus-Quest-2D">Red Evil: The Laylasaurus Quest</a></h4>
+<img src="https://skillicons.dev/icons?i=cpp&amp;perline=5" height="32" alt=""><img src="docs/assets/opengl.svg" height="32" alt="OpenGL">
+<p>2D OpenGL game demo about a student and his friend Layla, who turns into a dinosaur. I built the game mechanics.</p>
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/semantic-web-hw-2">Semantic Book Recommender</a></h4>
+<img src="https://skillicons.dev/icons?i=java,spring,elasticsearch,gradle,docker&amp;perline=5" height="32" alt="">
+<p>Book recommendations over an RDF/OWL knowledge graph, with graph visualization and a RAG chatbot on Elasticsearch embeddings. Team project: I built the Spring Boot setup, vector search, RAG indexing, graph page and chatbot.</p>
 </td>
 </tr>
 <tr>
 <td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/vscode-desk">vscode-desk</a></h4>
+<h4><a href="https://github.com/mariosakka/Order-Email-Processing-Automation-RPA">Order Email Automation Bot</a></h4>
+<img src="docs/assets/uipath.svg" height="32" alt="UiPath">
+<p>UiPath robot that reads order emails in Outlook, parses the order lines, updates a restock spreadsheet, confirms to the customer and logs every outcome.</p>
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/DIY-Laptop-Cooling-Pad">Wireless Laptop Cooling Pad</a></h4>
+<img src="https://skillicons.dev/icons?i=rust,py&amp;perline=5" height="32" alt="">
+<p>DIY cooling pad on a Raspberry Pi Pico W, programmed in Rust, controlled with buttons or wirelessly from a Python desktop app.</p>
+</td>
+<td valign="top" width="33%">
+<h4><a href="https://github.com/mariosakka/vscode-desk">VS Code Desk</a></h4>
 <img src="https://skillicons.dev/icons?i=ts&amp;perline=5" height="32" alt="">
 <p>Tabbed bookmark sidebar for VS Code with an embedded MCP server.</p>
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/sprouts">sprouts</a></h4>
-<img src="https://skillicons.dev/icons?i=ts,vue,react,angular&amp;perline=5" height="32" alt="">
-<p>Deterministic botanical SVG art for Vue, React and Angular.</p>
-</td>
-<td valign="top" width="33%">
-<h4><a href="https://github.com/mariosakka/uni-semester-hub">uni-semester-hub</a></h4>
-<img src="https://skillicons.dev/icons?i=vue,vite&amp;perline=5" height="32" alt="">
-<p>Data-driven semester hub: timetable, calendar, to-dos and course info.</p>
 </td>
 </tr>
 </table>
@@ -112,10 +112,12 @@ OOP · DSA · Web Programming · Operating Systems (Bash, C with processes and t
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [**Monitor.IoT**](https://github.com/mariosakka/monitor.iot) | End-to-end smart home service: devices, a deployed server and an app to control and monitor them | Flutter · Arduino · Express · Redis · MongoDB |
+| [**sprouts**](https://github.com/mariosakka/sprouts) | Deterministic botanical SVG art for Vue, React and Angular | TypeScript |
+| [**uni-semester-hub**](https://github.com/mariosakka/uni-semester-hub) | Data-driven semester hub: timetable, calendar, to-dos and course info | Vue 3 · Vite |
 | [**my-agent-skills**](https://github.com/mariosakka/my-agent-skills) | Reusable skills for Claude Code, Codex, Gemini CLI and others | Python |
 | [**DashGem**](https://github.com/andrauritu/DashGem---BuildWithAi) | Reads car dashboard warning lights from a photo, built at the Build with AI 2025 hackathon | Flutter · Gemini · Express |
 | [**E-Hotel**](https://github.com/mariosakka/E-Hotel) | Booking platform for a hotel chain | React · Express · Firebase · GCP |
-| [**Red Evil: The Laylasaurus Quest**](https://github.com/mariosakka/Red-Evil-The-Laylasaurus-Quest-2D) | 2D game demo, I did the game mechanics | OpenGL (C++) |
 | [**Acuranics**](https://github.com/Abd210/cancer_project) | Backend developer on a team project | Flutter · Express · Firebase |
 | [**8 Queens**](https://github.com/mariosakka/8-Queens-Problem-Genetic-Algorithms) | Genetic algorithm solutions to the 8 queens problem | Python |
 | [**ChessAndroidGame**](https://github.com/mariosakka/ChessAndroidGame) | Offline chess game for Android | Android |
