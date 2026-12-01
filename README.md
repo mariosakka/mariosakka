@@ -38,18 +38,17 @@ timeline
 
 ## 💼 Experience
 
-| When | Role | Where | What |
-| --- | --- | --- | --- |
-| Oct 2026 – now | **Cloud Solution Architect** | Microsoft | Azure |
-| Sep 2025 – Sep 2026 | **Junior Software Engineer** | Colete Online | Magento 2 integration for online stores (PHP, TypeScript) |
-| Jul – Sep 2025 | **Software Engineering Intern** | Colete Online | Built the first integration and performance test pipelines for the CBox platform, from scratch. Ran them under load with Grafana K6, fixed race conditions, and analysed slow backend queries (Node, Angular, Express, Prisma, MySQL) |
+<img src="docs/assets/cards/microsoft.svg" width="100%" alt="Microsoft, Cloud Solution Architect, Oct 2026 – now">
+
+<img src="docs/assets/cards/colete-junior.svg" width="100%" alt="Colete Online, Junior Software Engineer, Sep 2025 – Sep 2026">
+
+<img src="docs/assets/cards/colete-intern.svg" width="100%" alt="Colete Online, Software Engineering Intern, Jul – Sep 2025">
 
 ## 🤝 Organizations
 
-| When | Role | Where |
-| --- | --- | --- |
-| Nov 2024 – Aug 2025 | **App Dev Lead**, core team | <img src="docs/assets/gdg.svg" height="20" align="absmiddle" alt=""> [GDG on Campus UNSTPB](https://gdg.community.dev/gdg-on-campus-national-university-of-science-and-technology-politehnica-bucharest-bucharest-romania/): organised the App Development Workshop, gave talks at the Git workshop and volunteered at events |
-| 2023 | Volunteer | <img src="docs/assets/fils.png" height="20" align="absmiddle" alt=""> FILS-UPB, POLIFEST 2023 faculty booth |
+<img src="docs/assets/cards/gdg.svg" width="100%" alt="GDG on Campus UNSTPB, App Dev Lead, Nov 2024 – Aug 2025">
+
+<img src="docs/assets/cards/fils.svg" width="100%" alt="FILS-UPB, Volunteer, 2023">
 
 ## 🎓 Education
 

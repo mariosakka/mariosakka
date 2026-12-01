@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 114" role="img" aria-label="GDG on Campus UNSTPB: App Dev Lead, core team, Nov 2024 – Aug 2025. Organised the App Development Workshop, gave talks at the Git workshop and volunteered at events.">
+<style>
+.bg{fill:rgba(0,0,0,.045)}.n{fill:#1f2328}.r{fill:#3d444d}.m{fill:#656d76}.d{fill:#3d444d}
+@media (prefers-color-scheme:dark){.bg{fill:rgba(255,255,255,.06)}.n{fill:#f0f6fc}.r{fill:#d1d7e0}.m{fill:#9198a1}.d{fill:#d1d7e0}}
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+</style>
+<g>
+<animate attributeName="opacity" from="0" to="1" dur="0.9s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.9s" fill="freeze"/>
+<rect class="bg" x="0" y="4" width="860" height="106" rx="14"/>
+<rect x="24" y="25" width="64" height="64" rx="12" fill="#fff"/>
+<image x="30" y="31" width="52" height="52" preserveAspectRatio="xMidYMid meet" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA2NCI+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMTQgMzRMMzIgNTIiIHN0cm9rZT0iIzQyODVmNCIvPjxwYXRoIGQ9Ik0xNCAzMEwzMiAxMiIgc3Ryb2tlPSIjZWE0MzM1Ii8+PHBhdGggZD0iTTgyIDMwTDY0IDEyIiBzdHJva2U9IiMzNGE4NTMiLz48cGF0aCBkPSJNODIgMzRMNjQgNTIiIHN0cm9rZT0iI2ZiYmMwNCIvPjwvZz48L3N2Zz4K"/>
+<text class="n" x="108" y="45" font-size="18" font-weight="700">GDG on Campus UNSTPB</text>
+<text class="r" x="108" y="65" font-size="14">App Dev Lead, core team</text>
+<text class="m" x="108" y="85" font-size="12">Nov 2024 – Aug 2025</text>
+<g font-size="14"><text class="d" x="404" y="52">Organised the App Development Workshop, gave talks at the</text><text class="d" x="404" y="72">Git workshop and volunteered at events.</text></g>
+</g>
+</svg>
